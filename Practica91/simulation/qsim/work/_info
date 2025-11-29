@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica91\simulation\qsim
+vcircuitos_varios
+Z1 IddbE7m3mJXhVN>]4X6N3D3
+Z2 V1kojG>AWKP;zz]d5eSgk53
+Z3 dC:\Users\Usuario\Documents\UBU\Digitales\Practica91\simulation\qsim
+Z4 w1700609494
+Z5 8circuitos_varios.vo
+Z6 Fcircuitos_varios.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|circuitos_varios.vo|
+Z9 o-work work -O0
+!i10b 1
+Z10 !s100 UE5VW]8eD^]mPOec4N;2L3
+!s85 0
+Z11 !s108 1700609495.603000
+Z12 !s107 circuitos_varios.vo|
+!s101 -O0
+vcircuitos_varios_vlg_check_tst
+!i10b 1
+!s100 7=m83<QSI8Y7I6V>]IEV83
+Ib3h>NW3AZJK=Zz=?C2VzH2
+VKY076i;`@_coS?8HQOlCC1
+R3
+Z13 w1700609493
+Z14 8circuitos_varios.vt
+Z15 Fcircuitos_varios.vt
+L0 73
+R7
+r1
+!s85 0
+31
+Z16 !s108 1700609495.686000
+Z17 !s107 circuitos_varios.vt|
+Z18 !s90 -work|work|circuitos_varios.vt|
+!s101 -O0
+R9
+vcircuitos_varios_vlg_sample_tst
+!i10b 1
+!s100 4T]EAGlPN8EzJWiVlO[gA2
+IRfFRT6T0hoCGD?Ph=T9fT1
+VdT@KIg?D6JlRA0?0SUh^f0
+R3
+R13
+R14
+R15
+L0 29
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R9
+vcircuitos_varios_vlg_vec_tst
+!i10b 1
+!s100 jAM2RVRWN6^hWmCL[MA3H3
+Im]99;?Bgfg68hhMNBC0aX2
+Z19 V];=Ha^W6PO9ZaNMEJ]>T_1
+R3
+R13
+R14
+R15
+L0 276
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R9

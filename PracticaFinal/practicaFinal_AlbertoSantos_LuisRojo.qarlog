@@ -1,0 +1,26 @@
+Quartus II Archive log --	C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/practicaFinal_AlbertoSantos_LuisRojo.qarlog
+
+Archive:	C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/practicaFinal_AlbertoSantos_LuisRojo.qar
+Date:		Wed Jan 10 23:53:24 2024
+Quartus II 64-Bit		13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+
+	=========== Files Selected: ===========
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/DIP.vhd
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/KEY0.vhd
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/KEY1.vhd
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/LED.vhd
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/Waveform.vwf
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/Waveform1.vwf
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/Waveform2.vwf
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/Waveform3.vwf
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/Waveform4.vwf
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/Waveform5.vwf
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/incremental_db/compiled_partitions/practicaFinal.db_info
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/practicaFinal.bdf
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/practicaFinal.qpf
+C:/Users/Usuario/Documents/UBU/Digitales/PracticaFinal/practicaFinal.qsf
+c:/altera/13.0sp1/quartus/bin64/assignment_defaults.qdf
+	======= Total: 15 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.

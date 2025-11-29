@@ -1,0 +1,59 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do CajaFuerte_run_msim_rtl_vhdl.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vcom -93 -work work {C:/Users/Usuario/Documents/UBU/Digitales/Practica83/CajaFuerte.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity CajaFuerte
+# -- Compiling architecture Behavioral of CajaFuerte
+# 
+# vcom -93 -work work {C:/Users/Usuario/Documents/UBU/Digitales/Practica83/banco.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Compiling entity Testbench_CajaFuerte
+# -- Compiling architecture descripcion of Testbench_CajaFuerte
+# 
+# vsim -t 1ps -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneiv_hssi -L cycloneiv_pcie_hip -L cycloneiv -L rtl_work -L work -voptargs="+acc"  Testbench_CajaFuerte
+# vsim -L altera -L lpm -L sgate -L altera_mf -L altera_lnsim -L cycloneiv_hssi -L cycloneiv_pcie_hip -L cycloneiv -L rtl_work -L work -voptargs=\"+acc\" -t 1ps Testbench_CajaFuerte 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading work.testbench_cajafuerte(descripcion)
+# ** Warning: (vsim-3473) Component instance "conexion : sistema" is not bound.
+#    Time: 0 ps  Iteration: 0  Instance: /testbench_cajafuerte File: C:/Users/Usuario/Documents/UBU/Digitales/Practica83/banco.vhd
+# 
+# add wave *
+# view structure
+# .main_pane.structure.interior.cs.body.struct
+# view signals
+# .main_pane.objects.interior.cs.body.tree
+# run -all
+# Break key hit 
+restart
+# ** Warning: (vsim-3473) Component instance "conexion : sistema" is not bound.
+#    Time: 0 ps  Iteration: 0  Instance: /testbench_cajafuerte File: C:/Users/Usuario/Documents/UBU/Digitales/Practica83/banco.vhd
+force -freeze sim:/testbench_cajafuerte/CLK 1 0, 0 {5000 ps} -r {10 ns}
+force -freeze sim:/testbench_cajafuerte/Reset 1 0, 0 {10000 ps} -r {100 ns}
+run
+run
+force -freeze sim:/testbench_cajafuerte/Reset 0 0
+run
+restart
+# ** Warning: (vsim-3473) Component instance "conexion : sistema" is not bound.
+#    Time: 0 ps  Iteration: 0  Instance: /testbench_cajafuerte File: C:/Users/Usuario/Documents/UBU/Digitales/Practica83/banco.vhd
+force -freeze sim:/testbench_cajafuerte/CLK 1 0, 0 {5000 ps} -r {10 ns}
+force -freeze sim:/testbench_cajafuerte/Reset 0 0
+run

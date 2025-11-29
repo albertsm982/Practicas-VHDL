@@ -1,0 +1,79 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 7-1\simulation\modelsim
+Emux
+Z1 w1698926437
+Z2 DPx4 ieee 15 std_logic_arith 0 22 4`Y?g_lkdn;7UL9IiJck01
+Z3 DPx4 ieee 18 std_logic_unsigned 0 22 RYmj;=TK`k=k>D@Cz`zoB3
+Z4 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z5 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z6 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 7-1\simulation\modelsim
+Z7 8C:/Users/Usuario/Documents/UBU/Digitales/Practica 7-1/multiplexor.vhd
+Z8 FC:/Users/Usuario/Documents/UBU/Digitales/Practica 7-1/multiplexor.vhd
+l0
+L4
+VGSkCczXXKUK0hY]QULnRo2
+Z9 OV;C;10.1d;51
+31
+Z10 !s108 1698927608.108000
+Z11 !s90 -reportprogress|300|-93|-work|work|C:/Users/Usuario/Documents/UBU/Digitales/Practica 7-1/multiplexor.vhd|
+Z12 !s107 C:/Users/Usuario/Documents/UBU/Digitales/Practica 7-1/multiplexor.vhd|
+Z13 o-93 -work work -O0
+Z14 tExplicit 1
+!s100 ]<EP<jZUE=e<PJE92]QNK1
+!i10b 1
+Amux_arch
+R2
+R3
+R4
+R5
+DEx4 work 3 mux 0 22 GSkCczXXKUK0hY]QULnRo2
+l13
+L12
+Vo=<>[mkF`PW<MOJH@nd2:3
+R9
+31
+R10
+R11
+R12
+R13
+R14
+!s100 g9]IE4UMmgS_fJRX7kPe01
+!i10b 1
+Emux_bp
+Z15 w1698927360
+R4
+R5
+R6
+Z16 8C:/Users/Usuario/Documents/UBU/Digitales/Practica 7-1/prueba.vhd
+Z17 FC:/Users/Usuario/Documents/UBU/Digitales/Practica 7-1/prueba.vhd
+l0
+L4
+VC5XC=KC]dNSh>P<G0^g9o1
+!s100 Zm@0aHDGG6bP9Fi_8Xz5c3
+R9
+31
+!i10b 1
+Z18 !s108 1698927608.197000
+Z19 !s90 -reportprogress|300|-93|-work|work|C:/Users/Usuario/Documents/UBU/Digitales/Practica 7-1/prueba.vhd|
+Z20 !s107 C:/Users/Usuario/Documents/UBU/Digitales/Practica 7-1/prueba.vhd|
+R13
+R14
+Aserie
+R4
+R5
+DEx4 work 6 mux_bp 0 22 C5XC=KC]dNSh>P<G0^g9o1
+l19
+L6
+Vfj`HZgXYozhQdVTlPBA@b3
+!s100 hOfozdg25Zh2oDGSVVI3Q2
+R9
+31
+!i10b 1
+R18
+R19
+R20
+R13
+R14

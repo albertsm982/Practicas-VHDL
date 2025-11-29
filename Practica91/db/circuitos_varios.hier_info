@@ -1,0 +1,45 @@
+|circuitos_varios
+QD <= 74179:inst.QD
+SER => 74179:inst.SER
+A => 74179:inst.A
+B => 74179:inst.B
+LD => 74179:inst.LD
+D => 74179:inst.D
+C => 74179:inst.C
+CLRN => 74179:inst.CLRN
+ST => 74179:inst.ST
+CLK => 74179:inst.CLK
+QB <= 74179:inst.QB
+QC <= 74179:inst.QC
+QA <= 74179:inst.QA
+QDN <= 74179:inst.QDN
+
+
+|circuitos_varios|74179:inst
+QDN <= 34.DB_MAX_OUTPUT_PORT_TYPE
+CLRN => 13.ACLR
+CLRN => 14.ACLR
+CLRN => 15.ACLR
+CLRN => 16.ACLR
+CLK => 33.IN0
+SER => 24.IN0
+ST => 24.IN1
+ST => 37.IN0
+ST => 23.IN1
+ST => 22.IN1
+ST => 21.IN1
+LD => 35.IN0
+LD => 32.IN0
+LD => 30.IN0
+LD => 28.IN0
+LD => 26.IN0
+A => 32.IN1
+B => 30.IN1
+C => 28.IN1
+D => 26.IN1
+QA <= 16.DB_MAX_OUTPUT_PORT_TYPE
+QB <= 15.DB_MAX_OUTPUT_PORT_TYPE
+QC <= 14.DB_MAX_OUTPUT_PORT_TYPE
+QD <= 13.DB_MAX_OUTPUT_PORT_TYPE
+
+

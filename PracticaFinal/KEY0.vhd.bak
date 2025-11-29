@@ -1,0 +1,41 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.STD_LOGIC_ARITH.ALL;
+use IEEE.STD_LOGIC_UNSIGNED.ALL;
+
+entity KEY0 is
+    Port ( KEY0 : in STD_LOGIC;
+           DIPs : in STD_LOGIC_VECTOR (3 downto 0);
+           Potencia : out STD_LOGIC_VECTOR (1 downto 0);
+           Tiempo : out STD_LOGIC_VECTOR (3 downto 0));
+end KEY0;
+
+architecture Behavioral of KEY0 is
+    signal Contador_Potencia : STD_LOGIC_VECTOR (1 downto 0) := "00";
+    signal Contador_Tiempo : STD_LOGIC_VECTOR (3 downto 0) := "0000";
+begin
+    process(KEY0, DIP)
+    begin
+        -- Lógica para el cálculo de la potencia
+        if rising_edge(KEY0) and DIPs = "0001" then
+            -- Si KEY0 está presionado y no hay ninguna señal DIP activa
+            if Contador_Potencia = "11" then
+                Contador_Potencia <= "00";
+            else
+                Contador_Potencia <= Contador_Potencia + 1;
+            end if;
+        end if;
+
+        -- Lógica para el cálculo del tiempo
+        if DIPs /= "0000" then
+            -- Si hay alguna señal DIP activa
+            Contador_Tiempo <= Contador_Tiempo + 1;
+        else
+            Contador_Tiempo <= "0000";
+        end if;
+
+        -- Actualiza las salidas Potencia y Tiempo
+        Potencia <= Contador_Potencia;
+        Tiempo <= Contador_Tiempo;
+    end process;
+end Behavioral;

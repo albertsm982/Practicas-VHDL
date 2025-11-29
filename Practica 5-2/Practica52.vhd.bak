@@ -1,0 +1,22 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+
+entity Comparador is
+    Port (
+        A : in STD_LOGIC_VECTOR (3 downto 0);
+        C : in STD_LOGIC_VECTOR (3 downto 0);
+        X : out STD_LOGIC
+    );
+end Comparador;
+
+architecture Behavioral of Comparador is
+begin
+    process (A, C)
+    begin
+        if A = C then
+            X <= '1';
+        else
+            X <= '0';
+        end if;
+    end process;
+end Behavioral;

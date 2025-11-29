@@ -1,0 +1,29 @@
+|CajaFuerte
+CLK => l2~reg0.CLK
+CLK => l1~reg0.CLK
+CLK => l0~reg0.CLK
+CLK => Motor_puerta~reg0.CLK
+CLK => Alarma~reg0.CLK
+CLK => contador[1].CLK
+CLK => contador[2].CLK
+CLK => contador[3].CLK
+CLK => contador[4].CLK
+CLK => contador[5].CLK
+Reset => l2~reg0.ACLR
+Reset => l1~reg0.ACLR
+Reset => l0~reg0.ACLR
+Reset => Motor_puerta~reg0.ACLR
+Reset => Alarma~reg0.ACLR
+Reset => contador[1].ACLR
+Reset => contador[2].ACLR
+Reset => contador[3].ACLR
+Reset => contador[4].ACLR
+Reset => contador[5].ACLR
+Reset => process_0.IN1
+Alarma << Alarma~reg0.DB_MAX_OUTPUT_PORT_TYPE
+Motor_puerta <= Motor_puerta~reg0.DB_MAX_OUTPUT_PORT_TYPE
+l0 <= l0~reg0.DB_MAX_OUTPUT_PORT_TYPE
+l1 <= l1~reg0.DB_MAX_OUTPUT_PORT_TYPE
+l2 <= l2~reg0.DB_MAX_OUTPUT_PORT_TYPE
+
+

@@ -1,0 +1,71 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do semaforo_run_msim_rtl_vhdl.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vcom -93 -work work {C:/Users/Usuario/Documents/UBU/Digitales/Practica81/semaforo.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Compiling entity semaforo
+# -- Compiling architecture descripcion of semaforo
+# 
+vsim work.semaforo
+# vsim work.semaforo 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading work.semaforo(descripcion)
+add wave -position insertpoint  \
+sim:/semaforo/reset \
+sim:/semaforo/clk \
+sim:/semaforo/sem_veh
+force -freeze sim:/semaforo/clk 1 0, 0 {5000 ps} -r {10 ns}
+force -freeze sim:/semaforo/reset 1 0, 0 {19 ps} -r 380
+run
+restart
+force -freeze sim:/semaforo/clk 1 0, 0 {5000 ps} -r {10 ns}
+force -freeze sim:/semaforo/reset 1 0, 0 {14 ps} -r 280
+run
+force -freeze sim:/semaforo/reset 1 0, 0 {5 ps} -r 100 -can {10 ns}
+run
+restart
+force -freeze sim:/semaforo/reset 1 0, 0 {0 ps} -r 5
+run
+restart
+force -freeze sim:/semaforo/clk 1 0, 0 {5000 ps} -r {10 ns}
+force -freeze sim:/semaforo/reset 1 0 -cancel {10 ns}
+run
+restart
+force -freeze sim:/semaforo/clk 1 0, 0 {2500 ps} -r {5 ns}
+force -freeze sim:/semaforo/reset 1 0 -cancel {10 ns}
+run
+add wave -position insertpoint  \
+sim:/semaforo/Luz_verde \
+sim:/semaforo/Luz_ambar \
+sim:/semaforo/Luz_roja
+restart
+force -freeze sim:/semaforo/reset 1 0 -cancel {10 ns}
+force -freeze sim:/semaforo/clk 1 0, 0 {2500 ps} -r {5 ns}
+run
+add wave -position insertpoint  \
+sim:/semaforo/fin
+run
+restart
+force -freeze sim:/semaforo/reset 1 0, 0 {2500 ps} -r {5 ns}
+restart
+force -freeze sim:/semaforo/clk 1 0, 0 {2500 ps} -r {5 ns}
+force -freeze sim:/semaforo/reset 1 0 -cancel {10 ns}
+run

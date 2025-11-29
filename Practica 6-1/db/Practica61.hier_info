@@ -1,0 +1,15 @@
+|contador1
+clk => count[0].CLK
+clk => count[1].CLK
+clk => count[2].CLK
+clk => count[3].CLK
+clk => count[4].CLK
+clk => count[5].CLK
+Q[0] <= count[0].DB_MAX_OUTPUT_PORT_TYPE
+Q[1] <= count[1].DB_MAX_OUTPUT_PORT_TYPE
+Q[2] <= count[2].DB_MAX_OUTPUT_PORT_TYPE
+Q[3] <= count[3].DB_MAX_OUTPUT_PORT_TYPE
+Q[4] <= count[4].DB_MAX_OUTPUT_PORT_TYPE
+Q[5] <= count[5].DB_MAX_OUTPUT_PORT_TYPE
+
+

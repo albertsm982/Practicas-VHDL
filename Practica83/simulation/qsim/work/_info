@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica83\simulation\qsim
+vCajaFuerte
+Z1 Inm6^[3;8EQ2joW?lQF56R0
+Z2 Vj6mifG[P`iDQGI3Z8XzVV1
+Z3 dC:\Users\Usuario\Documents\UBU\Digitales\Practica83\simulation\qsim
+Z4 w1699988979
+Z5 8CajaFuerte.vo
+Z6 FCajaFuerte.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|CajaFuerte.vo|
+Z9 o-work work -O0
+Z10 n@caja@fuerte
+!i10b 1
+Z11 !s100 z2OQio_@VLSDcdR34oTTE0
+!s85 0
+Z12 !s108 1699988980.172000
+Z13 !s107 CajaFuerte.vo|
+!s101 -O0
+vCajaFuerte_vlg_check_tst
+!i10b 1
+Z14 !s100 Ca`[YOX2?N7njf0BaQYQ?2
+Z15 I8jlFl2jINNI]=RV@eA>c^1
+Z16 VVeFV67KB@MG<U`ElKKWW_1
+R3
+Z17 w1699988978
+Z18 8CajaFuerte.vt
+Z19 FCajaFuerte.vt
+L0 59
+R7
+r1
+!s85 0
+31
+Z20 !s108 1699988980.253000
+Z21 !s107 CajaFuerte.vt|
+Z22 !s90 -work|work|CajaFuerte.vt|
+!s101 -O0
+R9
+Z23 n@caja@fuerte_vlg_check_tst
+vCajaFuerte_vlg_sample_tst
+!i10b 1
+Z24 !s100 200lG[`IIWfD[QTGdVI?I0
+Z25 I?E`<d]kYzSnmz=]=[XmND1
+Z26 V`[<cJQ]_e8HU7cfC3b8R^2
+R3
+R17
+R18
+R19
+L0 29
+R7
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R9
+Z27 n@caja@fuerte_vlg_sample_tst
+vCajaFuerte_vlg_vec_tst
+!i10b 1
+Z28 !s100 S]_8XoRG@eQUN>_3RI^3f0
+Z29 IC>9b3654z_N6A2jL]QH1?3
+Z30 V8YNIAOhD4A>WI[PY8j8F[2
+R3
+R17
+R18
+R19
+Z31 L0 262
+R7
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R9
+Z32 n@caja@fuerte_vlg_vec_tst

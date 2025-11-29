@@ -1,0 +1,407 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do circuitos_varios_run_msim_gate_verilog.do 
+# if {[file exists gate_work]} {
+# 	vdel -lib gate_work -all
+# }
+# vlib gate_work
+# vmap work gate_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -vlog01compat -work work +incdir+. {circuitos_varios.vo}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module circuitos_varios
+# 
+# Top level modules:
+# 	circuitos_varios
+# 
+vsim work.circuitos_varios
+# vsim work.circuitos_varios 
+# Loading work.circuitos_varios
+# ** Error: (vsim-3033) circuitos_varios.vo(140): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(159): Instantiation of 'dffeas' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(176): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(186): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(199): Instantiation of 'cycloneiv_clkctrl' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(212): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(225): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(238): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(251): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(264): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(277): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(287): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(297): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(310): Instantiation of 'cycloneiv_clkctrl' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(327): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(344): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(354): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(371): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(381): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(398): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(417): Instantiation of 'dffeas' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(434): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(444): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(454): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(471): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(488): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(507): Instantiation of 'dffeas' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(524): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(541): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(558): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(568): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(585): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(602): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(619): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(636): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(655): Instantiation of 'dffeas' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(672): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(689): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# Error loading design
+vsim work.circuitos_varios
+# vsim work.circuitos_varios 
+# Loading work.circuitos_varios
+# ** Error: (vsim-3033) circuitos_varios.vo(140): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(159): Instantiation of 'dffeas' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(176): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(186): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(199): Instantiation of 'cycloneiv_clkctrl' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(212): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(225): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(238): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(251): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(264): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(277): Instantiation of 'cycloneiv_io_obuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(287): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(297): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(310): Instantiation of 'cycloneiv_clkctrl' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(327): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(344): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(354): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(371): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(381): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(398): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(417): Instantiation of 'dffeas' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(434): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(444): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(454): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(471): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(488): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(507): Instantiation of 'dffeas' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(524): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(541): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(558): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(568): Instantiation of 'cycloneiv_io_ibuf' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(585): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(602): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(619): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(636): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(655): Instantiation of 'dffeas' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(672): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# ** Error: (vsim-3033) circuitos_varios.vo(689): Instantiation of 'cycloneiv_lcell_comb' failed. The design unit was not found.
+# 
+#         Region: /circuitos_varios
+#         Searched libraries:
+#             C:/Users/Usuario/Documents/UBU/Digitales/Practica91/simulation/modelsim/gate_work
+# Error loading design

@@ -1,0 +1,84 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica82\simulation\modelsim
+Ecajafuerte
+Z1 w1699979065
+Z2 DPx4 ieee 18 std_logic_unsigned 0 22 RYmj;=TK`k=k>D@Cz`zoB3
+Z3 DPx4 ieee 15 std_logic_arith 0 22 4`Y?g_lkdn;7UL9IiJck01
+Z4 DPx3 std 6 textio 0 22 5>J:;AW>W0[[dW0I6EN1Q0
+Z5 DPx4 ieee 14 std_logic_1164 0 22 5=aWaoGZSMWIcH0i^f`XF1
+Z6 dC:\Users\Usuario\Documents\UBU\Digitales\Practica82\simulation\modelsim
+Z7 8C:/Users/Usuario/Documents/UBU/Digitales/Practica82/semaforo.vhd
+Z8 FC:/Users/Usuario/Documents/UBU/Digitales/Practica82/semaforo.vhd
+l0
+L6
+VM:Y@VPTf`8mkZQ1PH]<<?3
+Z9 OV;C;10.1d;51
+31
+Z10 !s108 1699979327.254000
+Z11 !s90 -reportprogress|300|-93|-work|work|C:/Users/Usuario/Documents/UBU/Digitales/Practica82/semaforo.vhd|
+Z12 !s107 C:/Users/Usuario/Documents/UBU/Digitales/Practica82/semaforo.vhd|
+Z13 o-93 -work work -O0
+Z14 tExplicit 1
+!s100 T>>akDVnl:MUL]g]YFJCX1
+!i10b 1
+Abehavioral
+R2
+R3
+R4
+R5
+Z15 DEx4 work 10 cajafuerte 0 22 M:Y@VPTf`8mkZQ1PH]<<?3
+l19
+L14
+V^jP71d1^B:]bNHlZ5kREN2
+R9
+31
+R10
+R11
+R12
+R13
+R14
+!s100 CJTg^=kG?GAAUQ_o6m?Bo1
+!i10b 1
+Etestbench_cajafuerte
+Z16 w1699979221
+R2
+R3
+R4
+R5
+R6
+Z17 8C:/Users/Usuario/Documents/UBU/Digitales/Practica82/banco.vhd
+Z18 FC:/Users/Usuario/Documents/UBU/Digitales/Practica82/banco.vhd
+l0
+L6
+Vc8UB0=>PB@S]bZPoHm<]Y1
+!s100 KmUE2FNMa]8MKBTN_L@9d1
+R9
+31
+!i10b 1
+Z19 !s108 1699979327.348000
+Z20 !s90 -reportprogress|300|-93|-work|work|C:/Users/Usuario/Documents/UBU/Digitales/Practica82/banco.vhd|
+Z21 !s107 C:/Users/Usuario/Documents/UBU/Digitales/Practica82/banco.vhd|
+R13
+R14
+Abehavioral
+R15
+R2
+R3
+R4
+R5
+DEx4 work 20 testbench_cajafuerte 0 22 c8UB0=>PB@S]bZPoHm<]Y1
+l15
+L9
+Vj3a3Hj[VlIAJ[VPOenGKI0
+!s100 <c2gbD6jQK8A?Z5f5;F741
+R9
+31
+!i10b 1
+R19
+R20
+R21
+R13
+R14

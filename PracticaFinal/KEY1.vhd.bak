@@ -1,0 +1,30 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.STD_LOGIC_ARITH.ALL;
+use IEEE.STD_LOGIC_UNSIGNED.ALL;
+
+entity DIP_KEY_Zona is
+    Port ( DIP_Switch : in STD_LOGIC_VECTOR (3 downto 0);
+           KEY1 : in STD_LOGIC;
+           Zona : out STD_LOGIC_VECTOR (1 downto 0));
+end DIP_KEY_Zona;
+
+architecture Behavioral of DIP_KEY_Zona is
+    signal Zona_internal : STD_LOGIC_VECTOR (1 downto 0) := "00";
+begin
+    process(DIP_Switch, KEY1)
+    begin
+        if KEY1 = '1' then
+            -- Si KEY1 está presionado, incrementa Zona en uno
+            Zona_internal <= Zona_internal + 1;
+            
+            -- Si Zona_internal llega a "11", reinicializa a "00"
+            if Zona_internal = "11" then
+                Zona_internal <= "00";
+            end if;
+        end if;
+
+        -- Actualiza la salida Zona con el valor interno
+        Zona <= Zona_internal;
+    end process;
+end Behavioral;

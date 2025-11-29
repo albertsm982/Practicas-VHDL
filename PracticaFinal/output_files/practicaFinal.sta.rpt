@@ -1,0 +1,1879 @@
+TimeQuest Timing Analyzer report for practicaFinal
+Wed Jan 10 23:29:19 2024
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow 1200mV 85C Model Fmax Summary
+  6. Timing Closure Recommendations
+  7. Slow 1200mV 85C Model Setup Summary
+  8. Slow 1200mV 85C Model Hold Summary
+  9. Slow 1200mV 85C Model Recovery Summary
+ 10. Slow 1200mV 85C Model Removal Summary
+ 11. Slow 1200mV 85C Model Minimum Pulse Width Summary
+ 12. Slow 1200mV 85C Model Setup: 'CLK'
+ 13. Slow 1200mV 85C Model Hold: 'CLK'
+ 14. Slow 1200mV 85C Model Minimum Pulse Width: 'CLK'
+ 15. Setup Times
+ 16. Hold Times
+ 17. Clock to Output Times
+ 18. Minimum Clock to Output Times
+ 19. Slow 1200mV 85C Model Metastability Report
+ 20. Slow 1200mV 0C Model Fmax Summary
+ 21. Slow 1200mV 0C Model Setup Summary
+ 22. Slow 1200mV 0C Model Hold Summary
+ 23. Slow 1200mV 0C Model Recovery Summary
+ 24. Slow 1200mV 0C Model Removal Summary
+ 25. Slow 1200mV 0C Model Minimum Pulse Width Summary
+ 26. Slow 1200mV 0C Model Setup: 'CLK'
+ 27. Slow 1200mV 0C Model Hold: 'CLK'
+ 28. Slow 1200mV 0C Model Minimum Pulse Width: 'CLK'
+ 29. Setup Times
+ 30. Hold Times
+ 31. Clock to Output Times
+ 32. Minimum Clock to Output Times
+ 33. Slow 1200mV 0C Model Metastability Report
+ 34. Fast 1200mV 0C Model Setup Summary
+ 35. Fast 1200mV 0C Model Hold Summary
+ 36. Fast 1200mV 0C Model Recovery Summary
+ 37. Fast 1200mV 0C Model Removal Summary
+ 38. Fast 1200mV 0C Model Minimum Pulse Width Summary
+ 39. Fast 1200mV 0C Model Setup: 'CLK'
+ 40. Fast 1200mV 0C Model Hold: 'CLK'
+ 41. Fast 1200mV 0C Model Minimum Pulse Width: 'CLK'
+ 42. Setup Times
+ 43. Hold Times
+ 44. Clock to Output Times
+ 45. Minimum Clock to Output Times
+ 46. Fast 1200mV 0C Model Metastability Report
+ 47. Multicorner Timing Analysis Summary
+ 48. Setup Times
+ 49. Hold Times
+ 50. Clock to Output Times
+ 51. Minimum Clock to Output Times
+ 52. Board Trace Model Assignments
+ 53. Input Transition Times
+ 54. Signal Integrity Metrics (Slow 1200mv 0c Model)
+ 55. Signal Integrity Metrics (Slow 1200mv 85c Model)
+ 56. Signal Integrity Metrics (Fast 1200mv 0c Model)
+ 57. Setup Transfers
+ 58. Hold Transfers
+ 59. Report TCCS
+ 60. Report RSKM
+ 61. Unconstrained Paths
+ 62. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; practicaFinal                                                     ;
+; Device Family      ; Cyclone IV GX                                                     ;
+; Device Name        ; EP4CGX15BF14C6                                                    ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Enabled                                                           ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 8      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                          ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; Clock Name ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; CLK        ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { CLK } ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+
+
++--------------------------------------------------+
+; Slow 1200mV 85C Model Fmax Summary               ;
++------------+-----------------+------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note ;
++------------+-----------------+------------+------+
+; 223.76 MHz ; 223.76 MHz      ; CLK        ;      ;
++------------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
+----------------------------------
+; Timing Closure Recommendations ;
+----------------------------------
+HTML report is unavailable in plain text report export.
+
+
++-------------------------------------+
+; Slow 1200mV 85C Model Setup Summary ;
++-------+--------+--------------------+
+; Clock ; Slack  ; End Point TNS      ;
++-------+--------+--------------------+
+; CLK   ; -3.469 ; -291.051           ;
++-------+--------+--------------------+
+
+
++------------------------------------+
+; Slow 1200mV 85C Model Hold Summary ;
++-------+-------+--------------------+
+; Clock ; Slack ; End Point TNS      ;
++-------+-------+--------------------+
+; CLK   ; 0.341 ; 0.000              ;
++-------+-------+--------------------+
+
+
+------------------------------------------
+; Slow 1200mV 85C Model Recovery Summary ;
+------------------------------------------
+No paths to report.
+
+
+-----------------------------------------
+; Slow 1200mV 85C Model Removal Summary ;
+-----------------------------------------
+No paths to report.
+
+
++---------------------------------------------------+
+; Slow 1200mV 85C Model Minimum Pulse Width Summary ;
++-------+--------+----------------------------------+
+; Clock ; Slack  ; End Point TNS                    ;
++-------+--------+----------------------------------+
+; CLK   ; -3.000 ; -111.000                         ;
++-------+--------+----------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Setup: 'CLK'                                                                        ;
++--------+------------+---------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node  ; To Node       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------+---------------+--------------+-------------+--------------+------------+------------+
+; -3.469 ; T[6]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.277      ; 4.741      ;
+; -3.468 ; T[5]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.277      ; 4.740      ;
+; -3.445 ; T[6]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.719      ;
+; -3.445 ; T[6]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.719      ;
+; -3.444 ; T[5]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.718      ;
+; -3.444 ; T[5]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.718      ;
+; -3.436 ; T[10]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.277      ; 4.708      ;
+; -3.412 ; T[10]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.686      ;
+; -3.412 ; T[10]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.686      ;
+; -3.390 ; pulsos[20] ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.280      ; 4.665      ;
+; -3.366 ; T[6]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.297      ;
+; -3.365 ; T[5]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.296      ;
+; -3.333 ; T[10]      ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.264      ;
+; -3.330 ; T[7]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.278      ; 4.603      ;
+; -3.320 ; T[8]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.278      ; 4.593      ;
+; -3.307 ; pulsos[6]  ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.278      ; 4.580      ;
+; -3.306 ; T[7]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.280      ; 4.581      ;
+; -3.306 ; T[7]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.280      ; 4.581      ;
+; -3.300 ; T[4]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.277      ; 4.572      ;
+; -3.296 ; T[8]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.280      ; 4.571      ;
+; -3.296 ; T[8]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.280      ; 4.571      ;
+; -3.276 ; T[4]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.550      ;
+; -3.276 ; T[4]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.550      ;
+; -3.271 ; pulsos[20] ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.282      ; 4.548      ;
+; -3.271 ; pulsos[20] ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.282      ; 4.548      ;
+; -3.236 ; pulsos[19] ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.280      ; 4.511      ;
+; -3.232 ; T[20]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; -0.105     ; 4.122      ;
+; -3.227 ; T[7]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.063     ; 4.159      ;
+; -3.217 ; T[8]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.063     ; 4.149      ;
+; -3.208 ; T[20]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; -0.103     ; 4.100      ;
+; -3.208 ; T[20]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; -0.103     ; 4.100      ;
+; -3.197 ; T[4]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.128      ;
+; -3.191 ; pulsos[25] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.438     ; 3.748      ;
+; -3.191 ; pulsos[25] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.438     ; 3.748      ;
+; -3.191 ; pulsos[25] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.438     ; 3.748      ;
+; -3.191 ; pulsos[25] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.438     ; 3.748      ;
+; -3.191 ; pulsos[25] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.438     ; 3.748      ;
+; -3.191 ; pulsos[25] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.438     ; 3.748      ;
+; -3.191 ; pulsos[25] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.438     ; 3.748      ;
+; -3.189 ; T[3]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.277      ; 4.461      ;
+; -3.188 ; pulsos[6]  ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.280      ; 4.463      ;
+; -3.188 ; pulsos[6]  ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.280      ; 4.463      ;
+; -3.186 ; pulsos[20] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.080     ; 4.101      ;
+; -3.186 ; pulsos[20] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.080     ; 4.101      ;
+; -3.186 ; pulsos[20] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.080     ; 4.101      ;
+; -3.186 ; pulsos[20] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.080     ; 4.101      ;
+; -3.186 ; pulsos[20] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.080     ; 4.101      ;
+; -3.186 ; pulsos[20] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.080     ; 4.101      ;
+; -3.186 ; pulsos[20] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.080     ; 4.101      ;
+; -3.178 ; T[18]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.452      ;
+; -3.178 ; T[15]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.452      ;
+; -3.173 ; pulsos[25] ; pulsos[17]    ; CLK          ; CLK         ; 1.000        ; -0.422     ; 3.746      ;
+; -3.173 ; pulsos[25] ; pulsos[18]    ; CLK          ; CLK         ; 1.000        ; -0.422     ; 3.746      ;
+; -3.173 ; pulsos[25] ; pulsos[19]    ; CLK          ; CLK         ; 1.000        ; -0.422     ; 3.746      ;
+; -3.173 ; pulsos[25] ; pulsos[20]    ; CLK          ; CLK         ; 1.000        ; -0.422     ; 3.746      ;
+; -3.173 ; pulsos[25] ; pulsos[21]    ; CLK          ; CLK         ; 1.000        ; -0.422     ; 3.746      ;
+; -3.173 ; pulsos[25] ; pulsos[24]    ; CLK          ; CLK         ; 1.000        ; -0.422     ; 3.746      ;
+; -3.173 ; pulsos[25] ; pulsos[26]    ; CLK          ; CLK         ; 1.000        ; -0.422     ; 3.746      ;
+; -3.168 ; pulsos[20] ; pulsos[17]    ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.099      ;
+; -3.168 ; pulsos[20] ; pulsos[18]    ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.099      ;
+; -3.168 ; pulsos[20] ; pulsos[19]    ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.099      ;
+; -3.168 ; pulsos[20] ; pulsos[20]    ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.099      ;
+; -3.168 ; pulsos[20] ; pulsos[21]    ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.099      ;
+; -3.168 ; pulsos[20] ; pulsos[24]    ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.099      ;
+; -3.168 ; pulsos[20] ; pulsos[26]    ; CLK          ; CLK         ; 1.000        ; -0.064     ; 4.099      ;
+; -3.165 ; T[3]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.439      ;
+; -3.165 ; T[3]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.439      ;
+; -3.161 ; T[6]       ; T[5]          ; CLK          ; CLK         ; 1.000        ; -0.065     ; 4.091      ;
+; -3.160 ; T[5]       ; T[5]          ; CLK          ; CLK         ; 1.000        ; -0.065     ; 4.090      ;
+; -3.154 ; pulsos[25] ; T[15]         ; CLK          ; CLK         ; 1.000        ; -0.421     ; 3.728      ;
+; -3.154 ; pulsos[25] ; T[16]         ; CLK          ; CLK         ; 1.000        ; -0.421     ; 3.728      ;
+; -3.154 ; pulsos[25] ; T[17]         ; CLK          ; CLK         ; 1.000        ; -0.421     ; 3.728      ;
+; -3.154 ; pulsos[25] ; T[18]         ; CLK          ; CLK         ; 1.000        ; -0.421     ; 3.728      ;
+; -3.154 ; T[18]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.281      ; 4.430      ;
+; -3.154 ; T[18]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.281      ; 4.430      ;
+; -3.154 ; T[15]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.281      ; 4.430      ;
+; -3.154 ; T[15]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.281      ; 4.430      ;
+; -3.153 ; T[16]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.279      ; 4.427      ;
+; -3.152 ; T[20]      ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.446     ; 3.701      ;
+; -3.149 ; pulsos[20] ; T[15]         ; CLK          ; CLK         ; 1.000        ; -0.063     ; 4.081      ;
+; -3.149 ; pulsos[20] ; T[16]         ; CLK          ; CLK         ; 1.000        ; -0.063     ; 4.081      ;
+; -3.149 ; pulsos[20] ; T[17]         ; CLK          ; CLK         ; 1.000        ; -0.063     ; 4.081      ;
+; -3.149 ; pulsos[20] ; T[18]         ; CLK          ; CLK         ; 1.000        ; -0.063     ; 4.081      ;
+; -3.133 ; pulsos[25] ; T[3]          ; CLK          ; CLK         ; 1.000        ; -0.420     ; 3.708      ;
+; -3.133 ; pulsos[25] ; T[4]          ; CLK          ; CLK         ; 1.000        ; -0.420     ; 3.708      ;
+; -3.133 ; pulsos[25] ; T[5]          ; CLK          ; CLK         ; 1.000        ; -0.420     ; 3.708      ;
+; -3.133 ; pulsos[25] ; T[6]          ; CLK          ; CLK         ; 1.000        ; -0.420     ; 3.708      ;
+; -3.133 ; pulsos[25] ; T[10]         ; CLK          ; CLK         ; 1.000        ; -0.420     ; 3.708      ;
+; -3.131 ; T[19]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.276      ; 4.402      ;
+; -3.129 ; T[16]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.281      ; 4.405      ;
+; -3.129 ; T[16]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.281      ; 4.405      ;
+; -3.129 ; T[21]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.276      ; 4.400      ;
+; -3.128 ; T[10]      ; T[5]          ; CLK          ; CLK         ; 1.000        ; -0.065     ; 4.058      ;
+; -3.128 ; pulsos[20] ; T[3]          ; CLK          ; CLK         ; 1.000        ; -0.062     ; 4.061      ;
+; -3.128 ; pulsos[20] ; T[4]          ; CLK          ; CLK         ; 1.000        ; -0.062     ; 4.061      ;
+; -3.128 ; pulsos[20] ; T[5]          ; CLK          ; CLK         ; 1.000        ; -0.062     ; 4.061      ;
+; -3.128 ; pulsos[20] ; T[6]          ; CLK          ; CLK         ; 1.000        ; -0.062     ; 4.061      ;
+; -3.128 ; pulsos[20] ; T[10]         ; CLK          ; CLK         ; 1.000        ; -0.062     ; 4.061      ;
+; -3.125 ; pulsos[24] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.080     ; 4.040      ;
+; -3.125 ; pulsos[24] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.080     ; 4.040      ;
++--------+------------+---------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Hold: 'CLK'                                                                           ;
++-------+---------------+---------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node     ; To Node       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+---------------+---------------+--------------+-------------+--------------+------------+------------+
+; 0.341 ; led_output[2] ; led_output[2] ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.577      ;
+; 0.341 ; led_output[3] ; led_output[3] ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.577      ;
+; 0.461 ; segundos[17]  ; segundos[18]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.067      ;
+; 0.463 ; segundos[19]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.069      ;
+; 0.463 ; segundos[21]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.069      ;
+; 0.478 ; segundos[16]  ; segundos[18]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.084      ;
+; 0.489 ; pulsos[15]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.421      ; 1.067      ;
+; 0.490 ; pulsos[21]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.069      ;
+; 0.505 ; pulsos[24]    ; pulsos[25]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.084      ;
+; 0.506 ; pulsos[14]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.421      ; 1.084      ;
+; 0.506 ; pulsos[20]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.085      ;
+; 0.507 ; pulsos[26]    ; pulsos[28]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.086      ;
+; 0.556 ; segundos[15]  ; segundos[15]  ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.792      ;
+; 0.557 ; segundos[1]   ; segundos[1]   ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.793      ;
+; 0.557 ; segundos[3]   ; segundos[3]   ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.793      ;
+; 0.557 ; segundos[5]   ; segundos[5]   ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.793      ;
+; 0.557 ; segundos[13]  ; segundos[13]  ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.793      ;
+; 0.557 ; segundos[29]  ; segundos[29]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.794      ;
+; 0.558 ; segundos[7]   ; segundos[7]   ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.794      ;
+; 0.558 ; segundos[9]   ; segundos[9]   ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.794      ;
+; 0.558 ; segundos[11]  ; segundos[11]  ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.794      ;
+; 0.558 ; segundos[23]  ; segundos[23]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.795      ;
+; 0.558 ; segundos[25]  ; segundos[25]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.795      ;
+; 0.558 ; segundos[27]  ; segundos[27]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.795      ;
+; 0.558 ; segundos[31]  ; segundos[31]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.795      ;
+; 0.558 ; segundos[22]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.795      ;
+; 0.559 ; segundos[2]   ; segundos[2]   ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.795      ;
+; 0.559 ; segundos[6]   ; segundos[6]   ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.795      ;
+; 0.559 ; segundos[14]  ; segundos[14]  ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.795      ;
+; 0.559 ; segundos[30]  ; segundos[30]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.796      ;
+; 0.559 ; segundos[18]  ; segundos[18]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.796      ;
+; 0.559 ; segundos[20]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.796      ;
+; 0.559 ; pulsos[29]    ; pulsos[29]    ; CLK          ; CLK         ; 0.000        ; 0.078      ; 0.794      ;
+; 0.560 ; segundos[4]   ; segundos[4]   ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.796      ;
+; 0.560 ; segundos[8]   ; segundos[8]   ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.796      ;
+; 0.560 ; segundos[10]  ; segundos[10]  ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.796      ;
+; 0.560 ; segundos[12]  ; segundos[12]  ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.796      ;
+; 0.560 ; segundos[24]  ; segundos[24]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.797      ;
+; 0.560 ; segundos[26]  ; segundos[26]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.797      ;
+; 0.560 ; segundos[28]  ; segundos[28]  ; CLK          ; CLK         ; 0.000        ; 0.080      ; 0.797      ;
+; 0.560 ; pulsos[23]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.078      ; 0.795      ;
+; 0.560 ; pulsos[31]    ; pulsos[31]    ; CLK          ; CLK         ; 0.000        ; 0.078      ; 0.795      ;
+; 0.560 ; pulsos[16]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.078      ; 0.795      ;
+; 0.560 ; pulsos[22]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.078      ; 0.795      ;
+; 0.560 ; pulsos[25]    ; pulsos[25]    ; CLK          ; CLK         ; 0.000        ; 0.078      ; 0.795      ;
+; 0.561 ; pulsos[30]    ; pulsos[30]    ; CLK          ; CLK         ; 0.000        ; 0.078      ; 0.796      ;
+; 0.562 ; pulsos[28]    ; pulsos[28]    ; CLK          ; CLK         ; 0.000        ; 0.078      ; 0.797      ;
+; 0.570 ; pulsos[15]    ; pulsos[15]    ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.792      ;
+; 0.571 ; pulsos[11]    ; pulsos[11]    ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.793      ;
+; 0.571 ; pulsos[13]    ; pulsos[13]    ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.793      ;
+; 0.572 ; segundos[17]  ; segundos[17]  ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.793      ;
+; 0.572 ; pulsos[6]     ; pulsos[6]     ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.794      ;
+; 0.572 ; pulsos[7]     ; pulsos[7]     ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.794      ;
+; 0.572 ; pulsos[9]     ; pulsos[9]     ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.794      ;
+; 0.572 ; pulsos[17]    ; pulsos[17]    ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.793      ;
+; 0.572 ; pulsos[19]    ; pulsos[19]    ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.793      ;
+; 0.573 ; segundos[19]  ; segundos[19]  ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.794      ;
+; 0.573 ; segundos[21]  ; segundos[21]  ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.794      ;
+; 0.573 ; segundos[21]  ; segundos[23]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.179      ;
+; 0.573 ; segundos[17]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.179      ;
+; 0.573 ; pulsos[2]     ; pulsos[2]     ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.795      ;
+; 0.573 ; pulsos[14]    ; pulsos[14]    ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.795      ;
+; 0.573 ; pulsos[21]    ; pulsos[21]    ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.794      ;
+; 0.574 ; segundos[16]  ; segundos[16]  ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.795      ;
+; 0.574 ; pulsos[4]     ; pulsos[4]     ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.796      ;
+; 0.574 ; pulsos[8]     ; pulsos[8]     ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.796      ;
+; 0.574 ; pulsos[10]    ; pulsos[10]    ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.796      ;
+; 0.574 ; pulsos[12]    ; pulsos[12]    ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.796      ;
+; 0.574 ; pulsos[18]    ; pulsos[18]    ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.795      ;
+; 0.575 ; segundos[19]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.181      ;
+; 0.575 ; segundos[21]  ; segundos[24]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.181      ;
+; 0.575 ; pulsos[1]     ; pulsos[1]     ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.811      ;
+; 0.575 ; pulsos[20]    ; pulsos[20]    ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.796      ;
+; 0.576 ; pulsos[24]    ; pulsos[24]    ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.797      ;
+; 0.576 ; pulsos[26]    ; pulsos[26]    ; CLK          ; CLK         ; 0.000        ; 0.064      ; 0.797      ;
+; 0.578 ; segundos[0]   ; segundos[0]   ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.814      ;
+; 0.578 ; pulsos[0]     ; pulsos[0]     ; CLK          ; CLK         ; 0.000        ; 0.079      ; 0.814      ;
+; 0.589 ; pulsos[3]     ; pulsos[3]     ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.811      ;
+; 0.590 ; segundos[16]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.196      ;
+; 0.590 ; pulsos[5]     ; pulsos[5]     ; CLK          ; CLK         ; 0.000        ; 0.065      ; 0.812      ;
+; 0.600 ; pulsos[21]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.179      ;
+; 0.601 ; pulsos[19]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.180      ;
+; 0.602 ; pulsos[13]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.421      ; 1.180      ;
+; 0.616 ; pulsos[20]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.195      ;
+; 0.617 ; pulsos[26]    ; pulsos[29]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.196      ;
+; 0.617 ; pulsos[18]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.196      ;
+; 0.619 ; pulsos[24]    ; pulsos[28]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.198      ;
+; 0.619 ; pulsos[26]    ; pulsos[30]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.198      ;
+; 0.619 ; pulsos[12]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.421      ; 1.197      ;
+; 0.685 ; segundos[19]  ; segundos[23]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.291      ;
+; 0.685 ; segundos[17]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.291      ;
+; 0.685 ; segundos[21]  ; segundos[25]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.291      ;
+; 0.687 ; segundos[21]  ; segundos[26]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.293      ;
+; 0.687 ; segundos[19]  ; segundos[24]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.293      ;
+; 0.702 ; segundos[16]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.449      ; 1.308      ;
+; 0.711 ; pulsos[19]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.290      ;
+; 0.712 ; pulsos[21]    ; pulsos[25]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.291      ;
+; 0.712 ; pulsos[17]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.291      ;
+; 0.714 ; pulsos[11]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.421      ; 1.292      ;
+; 0.727 ; pulsos[18]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.422      ; 1.306      ;
++-------+---------------+---------------+--------------+-------------+--------------+------------+------------+
+
+
++------------------------------------------------------------------------------------------+
+; Slow 1200mV 85C Model Minimum Pulse Width: 'CLK'                                         ;
++--------+--------------+----------------+------------+-------+------------+---------------+
+; Slack  ; Actual Width ; Required Width ; Type       ; Clock ; Clock Edge ; Target        ;
++--------+--------------+----------------+------------+-------+------------+---------------+
+; -3.000 ; 1.000        ; 4.000          ; Port Rate  ; CLK   ; Rise       ; CLK           ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[0]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[10]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[11]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[12]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[13]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[14]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[15]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[16]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[17]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[18]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[19]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[1]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[20]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[21]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[22]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[23]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[24]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[25]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[26]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[27]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[28]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[29]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[2]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[30]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[31]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[3]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[4]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[5]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[6]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[7]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[8]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[9]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[0] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[1] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[2] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[3] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[4] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[5] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[6] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[7] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[0]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[10]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[11]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[12]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[13]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[14]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[15]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[16]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[17]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[18]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[19]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[1]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[20]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[21]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[22]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[23]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[24]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[25]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[26]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[27]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[28]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[29]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[2]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[30]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[31]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[3]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[4]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[5]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[6]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[7]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[8]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[9]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[0]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[10]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[11]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[12]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[13]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[14]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[15]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[16]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[17]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[18]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[19]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[1]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[20]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[21]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[22]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[23]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[24]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[25]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[26]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[27]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[28]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[29]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[2]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[30]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[31]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[3]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[4]   ;
++--------+--------------+----------------+------------+-------+------------+---------------+
+
+
++--------------------------------------------------------------------------+
+; Setup Times                                                              ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; DIPs[*]      ; CLK        ; 4.401 ; 4.903 ; Rise       ; CLK             ;
+;  DIPs[0]     ; CLK        ; 4.401 ; 4.903 ; Rise       ; CLK             ;
+;  DIPs[1]     ; CLK        ; 3.219 ; 3.636 ; Rise       ; CLK             ;
+;  DIPs[2]     ; CLK        ; 3.089 ; 3.527 ; Rise       ; CLK             ;
+;  DIPs[3]     ; CLK        ; 1.112 ; 1.212 ; Rise       ; CLK             ;
+; Potencia[*]  ; CLK        ; 4.285 ; 4.786 ; Rise       ; CLK             ;
+;  Potencia[0] ; CLK        ; 4.159 ; 4.636 ; Rise       ; CLK             ;
+;  Potencia[1] ; CLK        ; 4.285 ; 4.786 ; Rise       ; CLK             ;
+; Tiempo[*]    ; CLK        ; 3.254 ; 3.758 ; Rise       ; CLK             ;
+;  Tiempo[0]   ; CLK        ; 3.254 ; 3.758 ; Rise       ; CLK             ;
+;  Tiempo[1]   ; CLK        ; 3.213 ; 3.720 ; Rise       ; CLK             ;
+;  Tiempo[2]   ; CLK        ; 2.913 ; 3.437 ; Rise       ; CLK             ;
+;  Tiempo[3]   ; CLK        ; 2.547 ; 3.030 ; Rise       ; CLK             ;
+; Zona[*]      ; CLK        ; 4.346 ; 4.847 ; Rise       ; CLK             ;
+;  Zona[0]     ; CLK        ; 4.220 ; 4.847 ; Rise       ; CLK             ;
+;  Zona[1]     ; CLK        ; 4.346 ; 4.637 ; Rise       ; CLK             ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Hold Times                                                                 ;
++--------------+------------+--------+--------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++--------------+------------+--------+--------+------------+-----------------+
+; DIPs[*]      ; CLK        ; 0.089  ; -0.019 ; Rise       ; CLK             ;
+;  DIPs[0]     ; CLK        ; -1.360 ; -1.873 ; Rise       ; CLK             ;
+;  DIPs[1]     ; CLK        ; -1.931 ; -2.340 ; Rise       ; CLK             ;
+;  DIPs[2]     ; CLK        ; -1.805 ; -2.236 ; Rise       ; CLK             ;
+;  DIPs[3]     ; CLK        ; 0.089  ; -0.019 ; Rise       ; CLK             ;
+; Potencia[*]  ; CLK        ; -1.383 ; -1.815 ; Rise       ; CLK             ;
+;  Potencia[0] ; CLK        ; -1.420 ; -1.874 ; Rise       ; CLK             ;
+;  Potencia[1] ; CLK        ; -1.383 ; -1.815 ; Rise       ; CLK             ;
+; Tiempo[*]    ; CLK        ; -1.106 ; -1.535 ; Rise       ; CLK             ;
+;  Tiempo[0]   ; CLK        ; -1.144 ; -1.584 ; Rise       ; CLK             ;
+;  Tiempo[1]   ; CLK        ; -1.106 ; -1.535 ; Rise       ; CLK             ;
+;  Tiempo[2]   ; CLK        ; -1.287 ; -1.766 ; Rise       ; CLK             ;
+;  Tiempo[3]   ; CLK        ; -1.226 ; -1.655 ; Rise       ; CLK             ;
+; Zona[*]      ; CLK        ; -1.255 ; -1.732 ; Rise       ; CLK             ;
+;  Zona[0]     ; CLK        ; -1.707 ; -2.205 ; Rise       ; CLK             ;
+;  Zona[1]     ; CLK        ; -1.255 ; -1.732 ; Rise       ; CLK             ;
++--------------+------------+--------+--------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Clock to Output Times                                                      ;
++----------------+------------+-------+-------+------------+-----------------+
+; Data Port      ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++----------------+------------+-------+-------+------------+-----------------+
+; LED[*]         ; CLK        ; 7.590 ; 7.585 ; Rise       ; CLK             ;
+;  LED[0]        ; CLK        ; 6.777 ; 6.774 ; Rise       ; CLK             ;
+;  LED[1]        ; CLK        ; 6.731 ; 6.669 ; Rise       ; CLK             ;
+;  LED[2]        ; CLK        ; 7.590 ; 7.585 ; Rise       ; CLK             ;
+;  LED[3]        ; CLK        ; 6.684 ; 6.635 ; Rise       ; CLK             ;
+;  LED[4]        ; CLK        ; 6.420 ; 6.415 ; Rise       ; CLK             ;
+;  LED[5]        ; CLK        ; 6.305 ; 6.256 ; Rise       ; CLK             ;
+;  LED[6]        ; CLK        ; 6.200 ; 6.134 ; Rise       ; CLK             ;
+;  LED[7]        ; CLK        ; 5.927 ; 5.867 ; Rise       ; CLK             ;
+; Tiempo_Out[*]  ; CLK        ; 6.960 ; 6.916 ; Rise       ; CLK             ;
+;  Tiempo_Out[0] ; CLK        ; 6.960 ; 6.916 ; Rise       ; CLK             ;
+;  Tiempo_Out[1] ; CLK        ; 6.476 ; 6.425 ; Rise       ; CLK             ;
+;  Tiempo_Out[2] ; CLK        ; 6.638 ; 6.571 ; Rise       ; CLK             ;
+;  Tiempo_Out[3] ; CLK        ; 6.923 ; 6.879 ; Rise       ; CLK             ;
++----------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                              ;
++----------------+------------+-------+-------+------------+-----------------+
+; Data Port      ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++----------------+------------+-------+-------+------------+-----------------+
+; LED[*]         ; CLK        ; 5.735 ; 5.673 ; Rise       ; CLK             ;
+;  LED[0]        ; CLK        ; 6.584 ; 6.579 ; Rise       ; CLK             ;
+;  LED[1]        ; CLK        ; 6.507 ; 6.443 ; Rise       ; CLK             ;
+;  LED[2]        ; CLK        ; 7.365 ; 7.359 ; Rise       ; CLK             ;
+;  LED[3]        ; CLK        ; 6.462 ; 6.412 ; Rise       ; CLK             ;
+;  LED[4]        ; CLK        ; 6.210 ; 6.202 ; Rise       ; CLK             ;
+;  LED[5]        ; CLK        ; 6.099 ; 6.050 ; Rise       ; CLK             ;
+;  LED[6]        ; CLK        ; 5.992 ; 5.924 ; Rise       ; CLK             ;
+;  LED[7]        ; CLK        ; 5.735 ; 5.673 ; Rise       ; CLK             ;
+; Tiempo_Out[*]  ; CLK        ; 6.267 ; 6.214 ; Rise       ; CLK             ;
+;  Tiempo_Out[0] ; CLK        ; 6.728 ; 6.683 ; Rise       ; CLK             ;
+;  Tiempo_Out[1] ; CLK        ; 6.267 ; 6.214 ; Rise       ; CLK             ;
+;  Tiempo_Out[2] ; CLK        ; 6.423 ; 6.354 ; Rise       ; CLK             ;
+;  Tiempo_Out[3] ; CLK        ; 6.692 ; 6.647 ; Rise       ; CLK             ;
++----------------+------------+-------+-------+------------+-----------------+
+
+
+----------------------------------------------
+; Slow 1200mV 85C Model Metastability Report ;
+----------------------------------------------
+No synchronizer chains to report.
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Fmax Summary                                                                         ;
++------------+-----------------+------------+---------------------------------------------------------------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note                                                          ;
++------------+-----------------+------------+---------------------------------------------------------------+
+; 250.63 MHz ; 250.0 MHz       ; CLK        ; limit due to minimum period restriction (max I/O toggle rate) ;
++------------+-----------------+------------+---------------------------------------------------------------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++------------------------------------+
+; Slow 1200mV 0C Model Setup Summary ;
++-------+--------+-------------------+
+; Clock ; Slack  ; End Point TNS     ;
++-------+--------+-------------------+
+; CLK   ; -2.990 ; -253.721          ;
++-------+--------+-------------------+
+
+
++-----------------------------------+
+; Slow 1200mV 0C Model Hold Summary ;
++-------+-------+-------------------+
+; Clock ; Slack ; End Point TNS     ;
++-------+-------+-------------------+
+; CLK   ; 0.297 ; 0.000             ;
++-------+-------+-------------------+
+
+
+-----------------------------------------
+; Slow 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Slow 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++--------------------------------------------------+
+; Slow 1200mV 0C Model Minimum Pulse Width Summary ;
++-------+--------+---------------------------------+
+; Clock ; Slack  ; End Point TNS                   ;
++-------+--------+---------------------------------+
+; CLK   ; -3.000 ; -111.000                        ;
++-------+--------+---------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Setup: 'CLK'                                                                         ;
++--------+------------+---------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node  ; To Node       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------+---------------+--------------+-------------+--------------+------------+------------+
+; -2.990 ; T[6]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.255      ; 4.240      ;
+; -2.990 ; T[5]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.255      ; 4.240      ;
+; -2.968 ; T[10]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.255      ; 4.218      ;
+; -2.958 ; T[6]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.896      ;
+; -2.958 ; T[5]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.896      ;
+; -2.955 ; T[6]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.257      ; 4.207      ;
+; -2.955 ; T[6]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.257      ; 4.207      ;
+; -2.955 ; T[5]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.257      ; 4.207      ;
+; -2.955 ; T[5]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.257      ; 4.207      ;
+; -2.936 ; T[10]      ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.874      ;
+; -2.933 ; T[10]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.257      ; 4.185      ;
+; -2.933 ; T[10]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.257      ; 4.185      ;
+; -2.929 ; pulsos[20] ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.257      ; 4.181      ;
+; -2.870 ; T[7]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.256      ; 4.121      ;
+; -2.867 ; pulsos[6]  ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.256      ; 4.118      ;
+; -2.859 ; T[8]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.256      ; 4.110      ;
+; -2.838 ; T[7]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.056     ; 3.777      ;
+; -2.837 ; T[4]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.255      ; 4.087      ;
+; -2.835 ; T[7]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.258      ; 4.088      ;
+; -2.835 ; T[7]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.258      ; 4.088      ;
+; -2.827 ; T[8]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.056     ; 3.766      ;
+; -2.824 ; T[8]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.258      ; 4.077      ;
+; -2.824 ; T[8]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.258      ; 4.077      ;
+; -2.810 ; T[4]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.748      ;
+; -2.805 ; pulsos[25] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.401      ;
+; -2.805 ; pulsos[25] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.401      ;
+; -2.805 ; pulsos[25] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.401      ;
+; -2.805 ; pulsos[25] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.401      ;
+; -2.805 ; pulsos[25] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.401      ;
+; -2.805 ; pulsos[25] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.401      ;
+; -2.805 ; pulsos[25] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.401      ;
+; -2.803 ; pulsos[20] ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.259      ; 4.057      ;
+; -2.803 ; pulsos[20] ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.259      ; 4.057      ;
+; -2.802 ; T[4]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.257      ; 4.054      ;
+; -2.802 ; T[4]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.257      ; 4.054      ;
+; -2.797 ; T[20]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; -0.096     ; 3.696      ;
+; -2.793 ; pulsos[19] ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.257      ; 4.045      ;
+; -2.789 ; pulsos[20] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.712      ;
+; -2.789 ; pulsos[20] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.712      ;
+; -2.789 ; pulsos[20] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.712      ;
+; -2.789 ; pulsos[20] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.712      ;
+; -2.789 ; pulsos[20] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.712      ;
+; -2.789 ; pulsos[20] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.712      ;
+; -2.789 ; pulsos[20] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.712      ;
+; -2.784 ; pulsos[25] ; pulsos[17]    ; CLK          ; CLK         ; 1.000        ; -0.384     ; 3.395      ;
+; -2.784 ; pulsos[25] ; pulsos[18]    ; CLK          ; CLK         ; 1.000        ; -0.384     ; 3.395      ;
+; -2.784 ; pulsos[25] ; pulsos[19]    ; CLK          ; CLK         ; 1.000        ; -0.384     ; 3.395      ;
+; -2.784 ; pulsos[25] ; pulsos[20]    ; CLK          ; CLK         ; 1.000        ; -0.384     ; 3.395      ;
+; -2.784 ; pulsos[25] ; pulsos[21]    ; CLK          ; CLK         ; 1.000        ; -0.384     ; 3.395      ;
+; -2.784 ; pulsos[25] ; pulsos[24]    ; CLK          ; CLK         ; 1.000        ; -0.384     ; 3.395      ;
+; -2.784 ; pulsos[25] ; pulsos[26]    ; CLK          ; CLK         ; 1.000        ; -0.384     ; 3.395      ;
+; -2.773 ; T[20]      ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.408     ; 3.360      ;
+; -2.772 ; T[6]       ; T[5]          ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.710      ;
+; -2.772 ; T[5]       ; T[5]          ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.710      ;
+; -2.766 ; pulsos[20] ; pulsos[17]    ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.704      ;
+; -2.766 ; pulsos[20] ; pulsos[18]    ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.704      ;
+; -2.766 ; pulsos[20] ; pulsos[19]    ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.704      ;
+; -2.766 ; pulsos[20] ; pulsos[20]    ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.704      ;
+; -2.766 ; pulsos[20] ; pulsos[21]    ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.704      ;
+; -2.766 ; pulsos[20] ; pulsos[24]    ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.704      ;
+; -2.766 ; pulsos[20] ; pulsos[26]    ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.704      ;
+; -2.764 ; pulsos[25] ; T[15]         ; CLK          ; CLK         ; 1.000        ; -0.383     ; 3.376      ;
+; -2.764 ; pulsos[25] ; T[16]         ; CLK          ; CLK         ; 1.000        ; -0.383     ; 3.376      ;
+; -2.764 ; pulsos[25] ; T[17]         ; CLK          ; CLK         ; 1.000        ; -0.383     ; 3.376      ;
+; -2.764 ; pulsos[25] ; T[18]         ; CLK          ; CLK         ; 1.000        ; -0.383     ; 3.376      ;
+; -2.756 ; pulsos[30] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[28] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[30] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[28] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[30] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[28] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[30] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[28] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[30] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[28] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[30] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[28] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[30] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.756 ; pulsos[28] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.399     ; 3.352      ;
+; -2.751 ; pulsos[20] ; T[15]         ; CLK          ; CLK         ; 1.000        ; -0.056     ; 3.690      ;
+; -2.751 ; pulsos[20] ; T[16]         ; CLK          ; CLK         ; 1.000        ; -0.056     ; 3.690      ;
+; -2.751 ; pulsos[20] ; T[17]         ; CLK          ; CLK         ; 1.000        ; -0.056     ; 3.690      ;
+; -2.751 ; pulsos[20] ; T[18]         ; CLK          ; CLK         ; 1.000        ; -0.056     ; 3.690      ;
+; -2.750 ; T[10]      ; T[5]          ; CLK          ; CLK         ; 1.000        ; -0.057     ; 3.688      ;
+; -2.750 ; pulsos[24] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.673      ;
+; -2.750 ; pulsos[24] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.673      ;
+; -2.750 ; pulsos[24] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.673      ;
+; -2.750 ; pulsos[24] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.673      ;
+; -2.750 ; pulsos[24] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.673      ;
+; -2.750 ; pulsos[24] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.673      ;
+; -2.750 ; pulsos[24] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.673      ;
+; -2.747 ; pulsos[26] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.670      ;
+; -2.747 ; pulsos[26] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.670      ;
+; -2.747 ; pulsos[26] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.670      ;
+; -2.747 ; pulsos[26] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.670      ;
+; -2.747 ; pulsos[26] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.670      ;
+; -2.747 ; pulsos[26] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.670      ;
+; -2.747 ; pulsos[26] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.072     ; 3.670      ;
+; -2.745 ; T[20]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; -0.094     ; 3.646      ;
+; -2.744 ; T[20]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; -0.094     ; 3.645      ;
++--------+------------+---------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Hold: 'CLK'                                                                            ;
++-------+---------------+---------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node     ; To Node       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+---------------+---------------+--------------+-------------+--------------+------------+------------+
+; 0.297 ; led_output[2] ; led_output[2] ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.511      ;
+; 0.297 ; led_output[3] ; led_output[3] ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.511      ;
+; 0.408 ; segundos[19]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 0.961      ;
+; 0.409 ; segundos[17]  ; segundos[18]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 0.962      ;
+; 0.409 ; segundos[21]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 0.962      ;
+; 0.422 ; segundos[16]  ; segundos[18]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 0.975      ;
+; 0.433 ; pulsos[15]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.383      ; 0.960      ;
+; 0.434 ; pulsos[21]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 0.962      ;
+; 0.442 ; pulsos[24]    ; pulsos[25]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 0.970      ;
+; 0.448 ; pulsos[26]    ; pulsos[28]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 0.976      ;
+; 0.448 ; pulsos[14]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.383      ; 0.975      ;
+; 0.448 ; pulsos[20]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 0.976      ;
+; 0.498 ; segundos[21]  ; segundos[23]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.051      ;
+; 0.502 ; segundos[1]   ; segundos[1]   ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.716      ;
+; 0.502 ; segundos[15]  ; segundos[15]  ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.716      ;
+; 0.503 ; segundos[3]   ; segundos[3]   ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.717      ;
+; 0.503 ; segundos[5]   ; segundos[5]   ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.717      ;
+; 0.503 ; segundos[11]  ; segundos[11]  ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.717      ;
+; 0.503 ; segundos[13]  ; segundos[13]  ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.717      ;
+; 0.503 ; segundos[27]  ; segundos[27]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.718      ;
+; 0.503 ; segundos[29]  ; segundos[29]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.718      ;
+; 0.503 ; segundos[31]  ; segundos[31]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.718      ;
+; 0.504 ; segundos[6]   ; segundos[6]   ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.718      ;
+; 0.504 ; segundos[7]   ; segundos[7]   ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.718      ;
+; 0.504 ; segundos[9]   ; segundos[9]   ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.718      ;
+; 0.504 ; segundos[23]  ; segundos[23]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.719      ;
+; 0.504 ; segundos[25]  ; segundos[25]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.719      ;
+; 0.504 ; segundos[18]  ; segundos[18]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.719      ;
+; 0.504 ; segundos[22]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.719      ;
+; 0.504 ; segundos[19]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.057      ;
+; 0.504 ; pulsos[29]    ; pulsos[29]    ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.718      ;
+; 0.504 ; pulsos[31]    ; pulsos[31]    ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.718      ;
+; 0.504 ; pulsos[16]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.718      ;
+; 0.504 ; pulsos[25]    ; pulsos[25]    ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.718      ;
+; 0.505 ; segundos[2]   ; segundos[2]   ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.719      ;
+; 0.505 ; segundos[4]   ; segundos[4]   ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.719      ;
+; 0.505 ; segundos[14]  ; segundos[14]  ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.719      ;
+; 0.505 ; segundos[21]  ; segundos[24]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.058      ;
+; 0.505 ; segundos[30]  ; segundos[30]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.720      ;
+; 0.505 ; segundos[20]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.720      ;
+; 0.505 ; segundos[17]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.058      ;
+; 0.505 ; pulsos[23]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.719      ;
+; 0.505 ; pulsos[22]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.719      ;
+; 0.506 ; segundos[8]   ; segundos[8]   ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.720      ;
+; 0.506 ; segundos[10]  ; segundos[10]  ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.720      ;
+; 0.506 ; segundos[12]  ; segundos[12]  ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.720      ;
+; 0.506 ; segundos[26]  ; segundos[26]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.721      ;
+; 0.506 ; segundos[28]  ; segundos[28]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.721      ;
+; 0.506 ; segundos[24]  ; segundos[24]  ; CLK          ; CLK         ; 0.000        ; 0.071      ; 0.721      ;
+; 0.506 ; pulsos[30]    ; pulsos[30]    ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.720      ;
+; 0.507 ; pulsos[28]    ; pulsos[28]    ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.721      ;
+; 0.515 ; pulsos[15]    ; pulsos[15]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.716      ;
+; 0.516 ; segundos[17]  ; segundos[17]  ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.717      ;
+; 0.516 ; segundos[19]  ; segundos[19]  ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.717      ;
+; 0.516 ; pulsos[11]    ; pulsos[11]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.717      ;
+; 0.516 ; pulsos[13]    ; pulsos[13]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.717      ;
+; 0.516 ; pulsos[17]    ; pulsos[17]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.717      ;
+; 0.516 ; pulsos[19]    ; pulsos[19]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.717      ;
+; 0.517 ; segundos[21]  ; segundos[21]  ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.718      ;
+; 0.517 ; pulsos[6]     ; pulsos[6]     ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.718      ;
+; 0.517 ; pulsos[7]     ; pulsos[7]     ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.718      ;
+; 0.517 ; pulsos[9]     ; pulsos[9]     ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.718      ;
+; 0.517 ; pulsos[21]    ; pulsos[21]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.718      ;
+; 0.518 ; segundos[16]  ; segundos[16]  ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.719      ;
+; 0.518 ; segundos[16]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.071      ;
+; 0.518 ; pulsos[2]     ; pulsos[2]     ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.719      ;
+; 0.518 ; pulsos[4]     ; pulsos[4]     ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.719      ;
+; 0.518 ; pulsos[12]    ; pulsos[12]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.719      ;
+; 0.518 ; pulsos[14]    ; pulsos[14]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.719      ;
+; 0.518 ; pulsos[18]    ; pulsos[18]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.719      ;
+; 0.519 ; pulsos[1]     ; pulsos[1]     ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.733      ;
+; 0.519 ; pulsos[8]     ; pulsos[8]     ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.720      ;
+; 0.519 ; pulsos[10]    ; pulsos[10]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.720      ;
+; 0.519 ; pulsos[20]    ; pulsos[20]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.720      ;
+; 0.519 ; pulsos[26]    ; pulsos[26]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.720      ;
+; 0.520 ; segundos[0]   ; segundos[0]   ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.734      ;
+; 0.520 ; pulsos[0]     ; pulsos[0]     ; CLK          ; CLK         ; 0.000        ; 0.070      ; 0.734      ;
+; 0.520 ; pulsos[24]    ; pulsos[24]    ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.721      ;
+; 0.523 ; pulsos[21]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.051      ;
+; 0.529 ; pulsos[19]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.057      ;
+; 0.530 ; pulsos[13]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.383      ; 1.057      ;
+; 0.533 ; pulsos[3]     ; pulsos[3]     ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.734      ;
+; 0.533 ; pulsos[5]     ; pulsos[5]     ; CLK          ; CLK         ; 0.000        ; 0.057      ; 0.734      ;
+; 0.537 ; pulsos[26]    ; pulsos[29]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.065      ;
+; 0.537 ; pulsos[20]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.065      ;
+; 0.543 ; pulsos[18]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.071      ;
+; 0.544 ; pulsos[26]    ; pulsos[30]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.072      ;
+; 0.544 ; pulsos[12]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.383      ; 1.071      ;
+; 0.545 ; pulsos[24]    ; pulsos[28]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.073      ;
+; 0.593 ; segundos[19]  ; segundos[23]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.146      ;
+; 0.594 ; segundos[21]  ; segundos[25]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.147      ;
+; 0.600 ; segundos[19]  ; segundos[24]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.153      ;
+; 0.601 ; segundos[17]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.154      ;
+; 0.601 ; segundos[21]  ; segundos[26]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.154      ;
+; 0.614 ; segundos[16]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.409      ; 1.167      ;
+; 0.618 ; pulsos[19]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.146      ;
+; 0.619 ; pulsos[21]    ; pulsos[25]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.147      ;
+; 0.626 ; pulsos[17]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.154      ;
+; 0.626 ; pulsos[11]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.383      ; 1.153      ;
+; 0.632 ; pulsos[18]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.384      ; 1.160      ;
++-------+---------------+---------------+--------------+-------------+--------------+------------+------------+
+
+
++------------------------------------------------------------------------------------------+
+; Slow 1200mV 0C Model Minimum Pulse Width: 'CLK'                                          ;
++--------+--------------+----------------+------------+-------+------------+---------------+
+; Slack  ; Actual Width ; Required Width ; Type       ; Clock ; Clock Edge ; Target        ;
++--------+--------------+----------------+------------+-------+------------+---------------+
+; -3.000 ; 1.000        ; 4.000          ; Port Rate  ; CLK   ; Rise       ; CLK           ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[0]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[10]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[11]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[12]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[13]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[14]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[15]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[16]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[17]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[18]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[19]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[1]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[20]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[21]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[22]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[23]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[24]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[25]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[26]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[27]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[28]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[29]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[2]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[30]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[31]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[3]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[4]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[5]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[6]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[7]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[8]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[9]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[0] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[1] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[2] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[3] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[4] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[5] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[6] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[7] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[0]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[10]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[11]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[12]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[13]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[14]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[15]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[16]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[17]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[18]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[19]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[1]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[20]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[21]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[22]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[23]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[24]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[25]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[26]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[27]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[28]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[29]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[2]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[30]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[31]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[3]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[4]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[5]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[6]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[7]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[8]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[9]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[0]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[10]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[11]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[12]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[13]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[14]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[15]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[16]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[17]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[18]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[19]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[1]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[20]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[21]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[22]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[23]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[24]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[25]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[26]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[27]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[28]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[29]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[2]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[30]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[31]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[3]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[4]   ;
++--------+--------------+----------------+------------+-------+------------+---------------+
+
+
++--------------------------------------------------------------------------+
+; Setup Times                                                              ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; DIPs[*]      ; CLK        ; 3.902 ; 4.291 ; Rise       ; CLK             ;
+;  DIPs[0]     ; CLK        ; 3.902 ; 4.291 ; Rise       ; CLK             ;
+;  DIPs[1]     ; CLK        ; 2.794 ; 3.157 ; Rise       ; CLK             ;
+;  DIPs[2]     ; CLK        ; 2.679 ; 3.056 ; Rise       ; CLK             ;
+;  DIPs[3]     ; CLK        ; 0.991 ; 1.137 ; Rise       ; CLK             ;
+; Potencia[*]  ; CLK        ; 3.799 ; 4.191 ; Rise       ; CLK             ;
+;  Potencia[0] ; CLK        ; 3.682 ; 4.054 ; Rise       ; CLK             ;
+;  Potencia[1] ; CLK        ; 3.799 ; 4.191 ; Rise       ; CLK             ;
+; Tiempo[*]    ; CLK        ; 2.842 ; 3.246 ; Rise       ; CLK             ;
+;  Tiempo[0]   ; CLK        ; 2.842 ; 3.246 ; Rise       ; CLK             ;
+;  Tiempo[1]   ; CLK        ; 2.824 ; 3.210 ; Rise       ; CLK             ;
+;  Tiempo[2]   ; CLK        ; 2.550 ; 2.941 ; Rise       ; CLK             ;
+;  Tiempo[3]   ; CLK        ; 2.214 ; 2.570 ; Rise       ; CLK             ;
+; Zona[*]      ; CLK        ; 3.780 ; 4.187 ; Rise       ; CLK             ;
+;  Zona[0]     ; CLK        ; 3.743 ; 4.187 ; Rise       ; CLK             ;
+;  Zona[1]     ; CLK        ; 3.780 ; 4.066 ; Rise       ; CLK             ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Hold Times                                                                 ;
++--------------+------------+--------+--------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++--------------+------------+--------+--------+------------+-----------------+
+; DIPs[*]      ; CLK        ; 0.076  ; -0.050 ; Rise       ; CLK             ;
+;  DIPs[0]     ; CLK        ; -1.148 ; -1.570 ; Rise       ; CLK             ;
+;  DIPs[1]     ; CLK        ; -1.649 ; -1.984 ; Rise       ; CLK             ;
+;  DIPs[2]     ; CLK        ; -1.539 ; -1.887 ; Rise       ; CLK             ;
+;  DIPs[3]     ; CLK        ; 0.076  ; -0.050 ; Rise       ; CLK             ;
+; Potencia[*]  ; CLK        ; -1.165 ; -1.498 ; Rise       ; CLK             ;
+;  Potencia[0] ; CLK        ; -1.195 ; -1.553 ; Rise       ; CLK             ;
+;  Potencia[1] ; CLK        ; -1.165 ; -1.498 ; Rise       ; CLK             ;
+; Tiempo[*]    ; CLK        ; -0.910 ; -1.249 ; Rise       ; CLK             ;
+;  Tiempo[0]   ; CLK        ; -0.928 ; -1.299 ; Rise       ; CLK             ;
+;  Tiempo[1]   ; CLK        ; -0.910 ; -1.249 ; Rise       ; CLK             ;
+;  Tiempo[2]   ; CLK        ; -1.077 ; -1.456 ; Rise       ; CLK             ;
+;  Tiempo[3]   ; CLK        ; -1.020 ; -1.356 ; Rise       ; CLK             ;
+; Zona[*]      ; CLK        ; -1.038 ; -1.420 ; Rise       ; CLK             ;
+;  Zona[0]     ; CLK        ; -1.461 ; -1.840 ; Rise       ; CLK             ;
+;  Zona[1]     ; CLK        ; -1.038 ; -1.420 ; Rise       ; CLK             ;
++--------------+------------+--------+--------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Clock to Output Times                                                      ;
++----------------+------------+-------+-------+------------+-----------------+
+; Data Port      ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++----------------+------------+-------+-------+------------+-----------------+
+; LED[*]         ; CLK        ; 6.776 ; 6.738 ; Rise       ; CLK             ;
+;  LED[0]        ; CLK        ; 6.025 ; 6.013 ; Rise       ; CLK             ;
+;  LED[1]        ; CLK        ; 6.045 ; 5.959 ; Rise       ; CLK             ;
+;  LED[2]        ; CLK        ; 6.776 ; 6.738 ; Rise       ; CLK             ;
+;  LED[3]        ; CLK        ; 6.012 ; 5.913 ; Rise       ; CLK             ;
+;  LED[4]        ; CLK        ; 5.774 ; 5.703 ; Rise       ; CLK             ;
+;  LED[5]        ; CLK        ; 5.666 ; 5.569 ; Rise       ; CLK             ;
+;  LED[6]        ; CLK        ; 5.550 ; 5.467 ; Rise       ; CLK             ;
+;  LED[7]        ; CLK        ; 5.291 ; 5.236 ; Rise       ; CLK             ;
+; Tiempo_Out[*]  ; CLK        ; 6.271 ; 6.169 ; Rise       ; CLK             ;
+;  Tiempo_Out[0] ; CLK        ; 6.271 ; 6.169 ; Rise       ; CLK             ;
+;  Tiempo_Out[1] ; CLK        ; 5.818 ; 5.740 ; Rise       ; CLK             ;
+;  Tiempo_Out[2] ; CLK        ; 5.978 ; 5.869 ; Rise       ; CLK             ;
+;  Tiempo_Out[3] ; CLK        ; 6.230 ; 6.130 ; Rise       ; CLK             ;
++----------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                              ;
++----------------+------------+-------+-------+------------+-----------------+
+; Data Port      ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++----------------+------------+-------+-------+------------+-----------------+
+; LED[*]         ; CLK        ; 5.117 ; 5.062 ; Rise       ; CLK             ;
+;  LED[0]        ; CLK        ; 5.851 ; 5.838 ; Rise       ; CLK             ;
+;  LED[1]        ; CLK        ; 5.841 ; 5.756 ; Rise       ; CLK             ;
+;  LED[2]        ; CLK        ; 6.572 ; 6.534 ; Rise       ; CLK             ;
+;  LED[3]        ; CLK        ; 5.814 ; 5.716 ; Rise       ; CLK             ;
+;  LED[4]        ; CLK        ; 5.587 ; 5.515 ; Rise       ; CLK             ;
+;  LED[5]        ; CLK        ; 5.482 ; 5.385 ; Rise       ; CLK             ;
+;  LED[6]        ; CLK        ; 5.364 ; 5.282 ; Rise       ; CLK             ;
+;  LED[7]        ; CLK        ; 5.117 ; 5.062 ; Rise       ; CLK             ;
+; Tiempo_Out[*]  ; CLK        ; 5.628 ; 5.549 ; Rise       ; CLK             ;
+;  Tiempo_Out[0] ; CLK        ; 6.063 ; 5.962 ; Rise       ; CLK             ;
+;  Tiempo_Out[1] ; CLK        ; 5.628 ; 5.549 ; Rise       ; CLK             ;
+;  Tiempo_Out[2] ; CLK        ; 5.782 ; 5.673 ; Rise       ; CLK             ;
+;  Tiempo_Out[3] ; CLK        ; 6.023 ; 5.924 ; Rise       ; CLK             ;
++----------------+------------+-------+-------+------------+-----------------+
+
+
+---------------------------------------------
+; Slow 1200mV 0C Model Metastability Report ;
+---------------------------------------------
+No synchronizer chains to report.
+
+
++------------------------------------+
+; Fast 1200mV 0C Model Setup Summary ;
++-------+--------+-------------------+
+; Clock ; Slack  ; End Point TNS     ;
++-------+--------+-------------------+
+; CLK   ; -1.519 ; -114.894          ;
++-------+--------+-------------------+
+
+
++-----------------------------------+
+; Fast 1200mV 0C Model Hold Summary ;
++-------+-------+-------------------+
+; Clock ; Slack ; End Point TNS     ;
++-------+-------+-------------------+
+; CLK   ; 0.178 ; 0.000             ;
++-------+-------+-------------------+
+
+
+-----------------------------------------
+; Fast 1200mV 0C Model Recovery Summary ;
+-----------------------------------------
+No paths to report.
+
+
+----------------------------------------
+; Fast 1200mV 0C Model Removal Summary ;
+----------------------------------------
+No paths to report.
+
+
++--------------------------------------------------+
+; Fast 1200mV 0C Model Minimum Pulse Width Summary ;
++-------+--------+---------------------------------+
+; Clock ; Slack  ; End Point TNS                   ;
++-------+--------+---------------------------------+
+; CLK   ; -3.000 ; -115.404                        ;
++-------+--------+---------------------------------+
+
+
++-----------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Setup: 'CLK'                                                                         ;
++--------+------------+---------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node  ; To Node       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+------------+---------------+--------------+-------------+--------------+------------+------------+
+; -1.519 ; T[6]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.148      ; 2.654      ;
+; -1.519 ; T[5]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.148      ; 2.654      ;
+; -1.493 ; T[6]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.630      ;
+; -1.493 ; T[5]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.630      ;
+; -1.492 ; T[6]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.629      ;
+; -1.492 ; T[5]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.629      ;
+; -1.481 ; T[10]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.148      ; 2.616      ;
+; -1.455 ; T[10]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.592      ;
+; -1.454 ; T[10]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.591      ;
+; -1.434 ; pulsos[20] ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.151      ; 2.572      ;
+; -1.432 ; T[4]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.148      ; 2.567      ;
+; -1.421 ; T[6]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.371      ;
+; -1.421 ; T[5]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.371      ;
+; -1.413 ; T[7]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.149      ; 2.549      ;
+; -1.410 ; T[8]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.149      ; 2.546      ;
+; -1.406 ; T[4]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.543      ;
+; -1.405 ; T[4]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.542      ;
+; -1.403 ; T[20]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; -0.059     ; 2.331      ;
+; -1.402 ; T[10]      ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.352      ;
+; -1.387 ; T[7]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.151      ; 2.525      ;
+; -1.386 ; T[7]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.151      ; 2.524      ;
+; -1.384 ; T[8]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.151      ; 2.522      ;
+; -1.383 ; T[8]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.151      ; 2.521      ;
+; -1.382 ; pulsos[20] ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.153      ; 2.522      ;
+; -1.381 ; pulsos[20] ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.153      ; 2.521      ;
+; -1.377 ; T[20]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; -0.057     ; 2.307      ;
+; -1.376 ; pulsos[6]  ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.149      ; 2.512      ;
+; -1.376 ; T[20]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; -0.057     ; 2.306      ;
+; -1.372 ; T[3]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.148      ; 2.507      ;
+; -1.346 ; T[3]       ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.483      ;
+; -1.346 ; pulsos[19] ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.151      ; 2.484      ;
+; -1.345 ; T[3]       ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.482      ;
+; -1.345 ; pulsos[20] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.047     ; 2.285      ;
+; -1.345 ; pulsos[20] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.047     ; 2.285      ;
+; -1.345 ; pulsos[20] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.047     ; 2.285      ;
+; -1.345 ; pulsos[20] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.047     ; 2.285      ;
+; -1.345 ; pulsos[20] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.047     ; 2.285      ;
+; -1.345 ; pulsos[20] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.047     ; 2.285      ;
+; -1.345 ; pulsos[20] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.047     ; 2.285      ;
+; -1.345 ; T[19]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.147      ; 2.479      ;
+; -1.344 ; T[15]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.481      ;
+; -1.344 ; T[21]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.147      ; 2.478      ;
+; -1.342 ; T[18]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.479      ;
+; -1.334 ; T[4]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.284      ;
+; -1.327 ; T[7]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.036     ; 2.278      ;
+; -1.324 ; pulsos[6]  ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.151      ; 2.462      ;
+; -1.324 ; T[16]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.150      ; 2.461      ;
+; -1.323 ; pulsos[6]  ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.151      ; 2.461      ;
+; -1.320 ; T[23]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.147      ; 2.454      ;
+; -1.320 ; T[24]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.147      ; 2.454      ;
+; -1.319 ; T[19]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.149      ; 2.455      ;
+; -1.318 ; pulsos[20] ; T[15]         ; CLK          ; CLK         ; 1.000        ; -0.036     ; 2.269      ;
+; -1.318 ; pulsos[20] ; T[16]         ; CLK          ; CLK         ; 1.000        ; -0.036     ; 2.269      ;
+; -1.318 ; pulsos[20] ; T[17]         ; CLK          ; CLK         ; 1.000        ; -0.036     ; 2.269      ;
+; -1.318 ; pulsos[20] ; T[18]         ; CLK          ; CLK         ; 1.000        ; -0.036     ; 2.269      ;
+; -1.318 ; T[15]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.152      ; 2.457      ;
+; -1.318 ; T[21]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.149      ; 2.454      ;
+; -1.318 ; T[19]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.149      ; 2.454      ;
+; -1.317 ; T[15]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.152      ; 2.456      ;
+; -1.317 ; T[21]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.149      ; 2.453      ;
+; -1.316 ; T[18]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.152      ; 2.455      ;
+; -1.316 ; pulsos[25] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.061      ;
+; -1.316 ; pulsos[25] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.061      ;
+; -1.316 ; pulsos[25] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.061      ;
+; -1.316 ; pulsos[25] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.061      ;
+; -1.316 ; pulsos[25] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.061      ;
+; -1.316 ; pulsos[25] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.061      ;
+; -1.316 ; pulsos[25] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.061      ;
+; -1.315 ; T[18]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.152      ; 2.454      ;
+; -1.312 ; T[8]       ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.036     ; 2.263      ;
+; -1.311 ; T[2]       ; led_output[1] ; CLK          ; CLK         ; 1.000        ; -0.047     ; 2.251      ;
+; -1.305 ; T[20]      ; T[0]          ; CLK          ; CLK         ; 1.000        ; -0.244     ; 2.048      ;
+; -1.299 ; pulsos[20] ; pulsos[17]    ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.249      ;
+; -1.299 ; pulsos[20] ; pulsos[18]    ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.249      ;
+; -1.299 ; pulsos[20] ; pulsos[19]    ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.249      ;
+; -1.299 ; pulsos[20] ; pulsos[20]    ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.249      ;
+; -1.299 ; pulsos[20] ; pulsos[21]    ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.249      ;
+; -1.299 ; pulsos[20] ; pulsos[24]    ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.249      ;
+; -1.299 ; pulsos[20] ; pulsos[26]    ; CLK          ; CLK         ; 1.000        ; -0.037     ; 2.249      ;
+; -1.298 ; T[16]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.152      ; 2.437      ;
+; -1.297 ; T[16]      ; led_output[3] ; CLK          ; CLK         ; 1.000        ; 0.152      ; 2.436      ;
+; -1.295 ; pulsos[30] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.040      ;
+; -1.295 ; pulsos[30] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.040      ;
+; -1.295 ; pulsos[30] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.040      ;
+; -1.295 ; pulsos[30] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.040      ;
+; -1.295 ; pulsos[30] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.040      ;
+; -1.295 ; pulsos[30] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.040      ;
+; -1.295 ; pulsos[30] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.040      ;
+; -1.294 ; T[11]      ; led_output[1] ; CLK          ; CLK         ; 1.000        ; 0.149      ; 2.430      ;
+; -1.294 ; pulsos[19] ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.153      ; 2.434      ;
+; -1.294 ; pulsos[28] ; T[19]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.039      ;
+; -1.294 ; pulsos[28] ; T[21]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.039      ;
+; -1.294 ; pulsos[28] ; T[22]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.039      ;
+; -1.294 ; pulsos[28] ; T[23]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.039      ;
+; -1.294 ; pulsos[28] ; T[24]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.039      ;
+; -1.294 ; pulsos[28] ; T[25]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.039      ;
+; -1.294 ; pulsos[28] ; T[26]         ; CLK          ; CLK         ; 1.000        ; -0.242     ; 2.039      ;
+; -1.294 ; T[23]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.149      ; 2.430      ;
+; -1.294 ; T[24]      ; led_output[2] ; CLK          ; CLK         ; 1.000        ; 0.149      ; 2.430      ;
+; -1.293 ; pulsos[20] ; T[3]          ; CLK          ; CLK         ; 1.000        ; -0.034     ; 2.246      ;
++--------+------------+---------------+--------------+-------------+--------------+------------+------------+
+
+
++-------------------------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Hold: 'CLK'                                                                            ;
++-------+---------------+---------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node     ; To Node       ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+---------------+---------------+--------------+-------------+--------------+------------+------------+
+; 0.178 ; led_output[2] ; led_output[2] ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.307      ;
+; 0.178 ; led_output[3] ; led_output[3] ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.307      ;
+; 0.251 ; segundos[17]  ; segundos[18]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.577      ;
+; 0.252 ; segundos[19]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.578      ;
+; 0.252 ; segundos[21]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.578      ;
+; 0.262 ; pulsos[15]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.230      ; 0.576      ;
+; 0.262 ; pulsos[21]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.578      ;
+; 0.264 ; segundos[16]  ; segundos[18]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.590      ;
+; 0.272 ; pulsos[24]    ; pulsos[25]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.588      ;
+; 0.275 ; pulsos[26]    ; pulsos[28]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.591      ;
+; 0.275 ; pulsos[20]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.591      ;
+; 0.276 ; pulsos[14]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.230      ; 0.590      ;
+; 0.298 ; segundos[15]  ; segundos[15]  ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.427      ;
+; 0.299 ; segundos[1]   ; segundos[1]   ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.428      ;
+; 0.299 ; segundos[3]   ; segundos[3]   ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.428      ;
+; 0.299 ; segundos[5]   ; segundos[5]   ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.428      ;
+; 0.299 ; segundos[7]   ; segundos[7]   ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.428      ;
+; 0.299 ; segundos[13]  ; segundos[13]  ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.428      ;
+; 0.299 ; pulsos[31]    ; pulsos[31]    ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.428      ;
+; 0.300 ; segundos[2]   ; segundos[2]   ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.429      ;
+; 0.300 ; segundos[6]   ; segundos[6]   ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.429      ;
+; 0.300 ; segundos[8]   ; segundos[8]   ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.429      ;
+; 0.300 ; segundos[9]   ; segundos[9]   ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.429      ;
+; 0.300 ; segundos[11]  ; segundos[11]  ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.429      ;
+; 0.300 ; segundos[14]  ; segundos[14]  ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.429      ;
+; 0.300 ; segundos[31]  ; segundos[31]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.428      ;
+; 0.300 ; pulsos[23]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.429      ;
+; 0.300 ; pulsos[29]    ; pulsos[29]    ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.429      ;
+; 0.300 ; pulsos[16]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.429      ;
+; 0.300 ; pulsos[25]    ; pulsos[25]    ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.429      ;
+; 0.301 ; segundos[4]   ; segundos[4]   ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.430      ;
+; 0.301 ; segundos[10]  ; segundos[10]  ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.430      ;
+; 0.301 ; segundos[12]  ; segundos[12]  ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.430      ;
+; 0.301 ; segundos[23]  ; segundos[23]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.429      ;
+; 0.301 ; segundos[25]  ; segundos[25]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.429      ;
+; 0.301 ; segundos[27]  ; segundos[27]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.429      ;
+; 0.301 ; segundos[29]  ; segundos[29]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.429      ;
+; 0.301 ; pulsos[30]    ; pulsos[30]    ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.430      ;
+; 0.301 ; pulsos[22]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.430      ;
+; 0.302 ; segundos[24]  ; segundos[24]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.430      ;
+; 0.302 ; segundos[30]  ; segundos[30]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.430      ;
+; 0.302 ; segundos[18]  ; segundos[18]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.430      ;
+; 0.302 ; segundos[20]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.430      ;
+; 0.302 ; segundos[22]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.430      ;
+; 0.302 ; pulsos[28]    ; pulsos[28]    ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.431      ;
+; 0.303 ; segundos[26]  ; segundos[26]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.431      ;
+; 0.303 ; segundos[28]  ; segundos[28]  ; CLK          ; CLK         ; 0.000        ; 0.044      ; 0.431      ;
+; 0.306 ; pulsos[15]    ; pulsos[15]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.427      ;
+; 0.307 ; pulsos[7]     ; pulsos[7]     ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.428      ;
+; 0.307 ; pulsos[11]    ; pulsos[11]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.428      ;
+; 0.307 ; pulsos[13]    ; pulsos[13]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.428      ;
+; 0.307 ; pulsos[17]    ; pulsos[17]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.428      ;
+; 0.308 ; segundos[17]  ; segundos[17]  ; CLK          ; CLK         ; 0.000        ; 0.036      ; 0.428      ;
+; 0.308 ; pulsos[2]     ; pulsos[2]     ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.429      ;
+; 0.308 ; pulsos[6]     ; pulsos[6]     ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.429      ;
+; 0.308 ; pulsos[8]     ; pulsos[8]     ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.429      ;
+; 0.308 ; pulsos[9]     ; pulsos[9]     ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.429      ;
+; 0.308 ; pulsos[14]    ; pulsos[14]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.429      ;
+; 0.308 ; pulsos[19]    ; pulsos[19]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.429      ;
+; 0.308 ; pulsos[21]    ; pulsos[21]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.429      ;
+; 0.309 ; segundos[16]  ; segundos[16]  ; CLK          ; CLK         ; 0.000        ; 0.036      ; 0.429      ;
+; 0.309 ; segundos[19]  ; segundos[19]  ; CLK          ; CLK         ; 0.000        ; 0.036      ; 0.429      ;
+; 0.309 ; segundos[21]  ; segundos[21]  ; CLK          ; CLK         ; 0.000        ; 0.036      ; 0.429      ;
+; 0.309 ; pulsos[4]     ; pulsos[4]     ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.430      ;
+; 0.309 ; pulsos[10]    ; pulsos[10]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.430      ;
+; 0.309 ; pulsos[12]    ; pulsos[12]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.430      ;
+; 0.309 ; pulsos[18]    ; pulsos[18]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.430      ;
+; 0.309 ; pulsos[20]    ; pulsos[20]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.430      ;
+; 0.309 ; pulsos[24]    ; pulsos[24]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.430      ;
+; 0.309 ; pulsos[26]    ; pulsos[26]    ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.430      ;
+; 0.310 ; segundos[0]   ; segundos[0]   ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.439      ;
+; 0.310 ; pulsos[0]     ; pulsos[0]     ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.439      ;
+; 0.310 ; pulsos[1]     ; pulsos[1]     ; CLK          ; CLK         ; 0.000        ; 0.045      ; 0.439      ;
+; 0.315 ; segundos[21]  ; segundos[23]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.641      ;
+; 0.317 ; segundos[17]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.643      ;
+; 0.318 ; segundos[19]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.644      ;
+; 0.318 ; segundos[21]  ; segundos[24]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.644      ;
+; 0.319 ; pulsos[3]     ; pulsos[3]     ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.440      ;
+; 0.319 ; pulsos[5]     ; pulsos[5]     ; CLK          ; CLK         ; 0.000        ; 0.037      ; 0.440      ;
+; 0.325 ; pulsos[21]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.641      ;
+; 0.328 ; pulsos[19]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.644      ;
+; 0.329 ; pulsos[13]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.230      ; 0.643      ;
+; 0.330 ; segundos[16]  ; segundos[20]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.656      ;
+; 0.338 ; pulsos[26]    ; pulsos[29]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.654      ;
+; 0.338 ; pulsos[20]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.654      ;
+; 0.341 ; pulsos[24]    ; pulsos[28]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.657      ;
+; 0.341 ; pulsos[26]    ; pulsos[30]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.657      ;
+; 0.341 ; pulsos[18]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.657      ;
+; 0.343 ; pulsos[12]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.230      ; 0.657      ;
+; 0.381 ; segundos[21]  ; segundos[25]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.707      ;
+; 0.381 ; segundos[19]  ; segundos[23]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.707      ;
+; 0.383 ; segundos[17]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.709      ;
+; 0.384 ; segundos[21]  ; segundos[26]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.710      ;
+; 0.384 ; segundos[19]  ; segundos[24]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.710      ;
+; 0.391 ; pulsos[21]    ; pulsos[25]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.707      ;
+; 0.391 ; pulsos[19]    ; pulsos[23]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.707      ;
+; 0.393 ; pulsos[17]    ; pulsos[22]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.709      ;
+; 0.395 ; pulsos[11]    ; pulsos[16]    ; CLK          ; CLK         ; 0.000        ; 0.230      ; 0.709      ;
+; 0.396 ; segundos[16]  ; segundos[22]  ; CLK          ; CLK         ; 0.000        ; 0.242      ; 0.722      ;
+; 0.404 ; pulsos[26]    ; pulsos[31]    ; CLK          ; CLK         ; 0.000        ; 0.232      ; 0.720      ;
++-------+---------------+---------------+--------------+-------------+--------------+------------+------------+
+
+
++------------------------------------------------------------------------------------------+
+; Fast 1200mV 0C Model Minimum Pulse Width: 'CLK'                                          ;
++--------+--------------+----------------+------------+-------+------------+---------------+
+; Slack  ; Actual Width ; Required Width ; Type       ; Clock ; Clock Edge ; Target        ;
++--------+--------------+----------------+------------+-------+------------+---------------+
+; -3.000 ; 1.000        ; 4.000          ; Port Rate  ; CLK   ; Rise       ; CLK           ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[0]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[10]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[11]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[12]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[13]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[14]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[15]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[16]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[17]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[18]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[19]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[1]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[20]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[21]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[22]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[23]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[24]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[25]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[26]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[27]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[28]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[29]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[2]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[30]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[31]         ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[3]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[4]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[5]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[6]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[7]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[8]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; T[9]          ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[0] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[1] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[2] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[3] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[4] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[5] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[6] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; led_output[7] ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[0]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[10]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[11]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[12]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[13]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[14]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[15]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[16]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[17]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[18]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[19]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[1]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[20]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[21]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[22]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[23]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[24]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[25]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[26]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[27]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[28]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[29]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[2]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[30]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[31]    ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[3]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[4]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[5]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[6]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[7]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[8]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; pulsos[9]     ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[0]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[10]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[11]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[12]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[13]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[14]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[15]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[16]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[17]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[18]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[19]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[1]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[20]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[21]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[22]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[23]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[24]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[25]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[26]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[27]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[28]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[29]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[2]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[30]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[31]  ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[3]   ;
+; -1.000 ; 1.000        ; 2.000          ; Min Period ; CLK   ; Rise       ; segundos[4]   ;
++--------+--------------+----------------+------------+-------+------------+---------------+
+
+
++--------------------------------------------------------------------------+
+; Setup Times                                                              ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; DIPs[*]      ; CLK        ; 2.462 ; 3.095 ; Rise       ; CLK             ;
+;  DIPs[0]     ; CLK        ; 2.462 ; 3.095 ; Rise       ; CLK             ;
+;  DIPs[1]     ; CLK        ; 1.822 ; 2.335 ; Rise       ; CLK             ;
+;  DIPs[2]     ; CLK        ; 1.769 ; 2.283 ; Rise       ; CLK             ;
+;  DIPs[3]     ; CLK        ; 0.656 ; 0.884 ; Rise       ; CLK             ;
+; Potencia[*]  ; CLK        ; 2.401 ; 3.034 ; Rise       ; CLK             ;
+;  Potencia[0] ; CLK        ; 2.326 ; 2.950 ; Rise       ; CLK             ;
+;  Potencia[1] ; CLK        ; 2.401 ; 3.034 ; Rise       ; CLK             ;
+; Tiempo[*]    ; CLK        ; 1.816 ; 2.436 ; Rise       ; CLK             ;
+;  Tiempo[0]   ; CLK        ; 1.816 ; 2.436 ; Rise       ; CLK             ;
+;  Tiempo[1]   ; CLK        ; 1.803 ; 2.419 ; Rise       ; CLK             ;
+;  Tiempo[2]   ; CLK        ; 1.634 ; 2.319 ; Rise       ; CLK             ;
+;  Tiempo[3]   ; CLK        ; 1.407 ; 2.049 ; Rise       ; CLK             ;
+; Zona[*]      ; CLK        ; 2.436 ; 3.071 ; Rise       ; CLK             ;
+;  Zona[0]     ; CLK        ; 2.298 ; 3.071 ; Rise       ; CLK             ;
+;  Zona[1]     ; CLK        ; 2.436 ; 2.887 ; Rise       ; CLK             ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Hold Times                                                                 ;
++--------------+------------+--------+--------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++--------------+------------+--------+--------+------------+-----------------+
+; DIPs[*]      ; CLK        ; 0.046  ; -0.242 ; Rise       ; CLK             ;
+;  DIPs[0]     ; CLK        ; -0.747 ; -1.360 ; Rise       ; CLK             ;
+;  DIPs[1]     ; CLK        ; -1.071 ; -1.630 ; Rise       ; CLK             ;
+;  DIPs[2]     ; CLK        ; -1.020 ; -1.580 ; Rise       ; CLK             ;
+;  DIPs[3]     ; CLK        ; 0.046  ; -0.242 ; Rise       ; CLK             ;
+; Potencia[*]  ; CLK        ; -0.781 ; -1.367 ; Rise       ; CLK             ;
+;  Potencia[0] ; CLK        ; -0.802 ; -1.407 ; Rise       ; CLK             ;
+;  Potencia[1] ; CLK        ; -0.781 ; -1.367 ; Rise       ; CLK             ;
+; Tiempo[*]    ; CLK        ; -0.621 ; -1.195 ; Rise       ; CLK             ;
+;  Tiempo[0]   ; CLK        ; -0.640 ; -1.217 ; Rise       ; CLK             ;
+;  Tiempo[1]   ; CLK        ; -0.621 ; -1.195 ; Rise       ; CLK             ;
+;  Tiempo[2]   ; CLK        ; -0.740 ; -1.351 ; Rise       ; CLK             ;
+;  Tiempo[3]   ; CLK        ; -0.692 ; -1.281 ; Rise       ; CLK             ;
+; Zona[*]      ; CLK        ; -0.709 ; -1.317 ; Rise       ; CLK             ;
+;  Zona[0]     ; CLK        ; -0.960 ; -1.609 ; Rise       ; CLK             ;
+;  Zona[1]     ; CLK        ; -0.709 ; -1.317 ; Rise       ; CLK             ;
++--------------+------------+--------+--------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Clock to Output Times                                                      ;
++----------------+------------+-------+-------+------------+-----------------+
+; Data Port      ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++----------------+------------+-------+-------+------------+-----------------+
+; LED[*]         ; CLK        ; 4.531 ; 4.619 ; Rise       ; CLK             ;
+;  LED[0]        ; CLK        ; 4.091 ; 4.153 ; Rise       ; CLK             ;
+;  LED[1]        ; CLK        ; 3.904 ; 3.970 ; Rise       ; CLK             ;
+;  LED[2]        ; CLK        ; 4.531 ; 4.619 ; Rise       ; CLK             ;
+;  LED[3]        ; CLK        ; 3.942 ; 3.962 ; Rise       ; CLK             ;
+;  LED[4]        ; CLK        ; 3.810 ; 3.848 ; Rise       ; CLK             ;
+;  LED[5]        ; CLK        ; 3.736 ; 3.753 ; Rise       ; CLK             ;
+;  LED[6]        ; CLK        ; 3.604 ; 3.656 ; Rise       ; CLK             ;
+;  LED[7]        ; CLK        ; 3.467 ; 3.507 ; Rise       ; CLK             ;
+; Tiempo_Out[*]  ; CLK        ; 4.099 ; 4.146 ; Rise       ; CLK             ;
+;  Tiempo_Out[0] ; CLK        ; 4.099 ; 4.146 ; Rise       ; CLK             ;
+;  Tiempo_Out[1] ; CLK        ; 3.785 ; 3.854 ; Rise       ; CLK             ;
+;  Tiempo_Out[2] ; CLK        ; 3.869 ; 3.941 ; Rise       ; CLK             ;
+;  Tiempo_Out[3] ; CLK        ; 4.064 ; 4.112 ; Rise       ; CLK             ;
++----------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                              ;
++----------------+------------+-------+-------+------------+-----------------+
+; Data Port      ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++----------------+------------+-------+-------+------------+-----------------+
+; LED[*]         ; CLK        ; 3.352 ; 3.389 ; Rise       ; CLK             ;
+;  LED[0]        ; CLK        ; 3.975 ; 4.034 ; Rise       ; CLK             ;
+;  LED[1]        ; CLK        ; 3.771 ; 3.833 ; Rise       ; CLK             ;
+;  LED[2]        ; CLK        ; 4.398 ; 4.483 ; Rise       ; CLK             ;
+;  LED[3]        ; CLK        ; 3.812 ; 3.828 ; Rise       ; CLK             ;
+;  LED[4]        ; CLK        ; 3.686 ; 3.720 ; Rise       ; CLK             ;
+;  LED[5]        ; CLK        ; 3.613 ; 3.627 ; Rise       ; CLK             ;
+;  LED[6]        ; CLK        ; 3.481 ; 3.529 ; Rise       ; CLK             ;
+;  LED[7]        ; CLK        ; 3.352 ; 3.389 ; Rise       ; CLK             ;
+; Tiempo_Out[*]  ; CLK        ; 3.660 ; 3.726 ; Rise       ; CLK             ;
+;  Tiempo_Out[0] ; CLK        ; 3.962 ; 4.006 ; Rise       ; CLK             ;
+;  Tiempo_Out[1] ; CLK        ; 3.660 ; 3.726 ; Rise       ; CLK             ;
+;  Tiempo_Out[2] ; CLK        ; 3.741 ; 3.809 ; Rise       ; CLK             ;
+;  Tiempo_Out[3] ; CLK        ; 3.929 ; 3.973 ; Rise       ; CLK             ;
++----------------+------------+-------+-------+------------+-----------------+
+
+
+---------------------------------------------
+; Fast 1200mV 0C Model Metastability Report ;
+---------------------------------------------
+No synchronizer chains to report.
+
+
++--------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                            ;
++------------------+----------+-------+----------+---------+---------------------+
+; Clock            ; Setup    ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+----------+-------+----------+---------+---------------------+
+; Worst-case Slack ; -3.469   ; 0.178 ; N/A      ; N/A     ; -3.000              ;
+;  CLK             ; -3.469   ; 0.178 ; N/A      ; N/A     ; -3.000              ;
+; Design-wide TNS  ; -291.051 ; 0.0   ; 0.0      ; 0.0     ; -115.404            ;
+;  CLK             ; -291.051 ; 0.000 ; N/A      ; N/A     ; -115.404            ;
++------------------+----------+-------+----------+---------+---------------------+
+
+
++--------------------------------------------------------------------------+
+; Setup Times                                                              ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; DIPs[*]      ; CLK        ; 4.401 ; 4.903 ; Rise       ; CLK             ;
+;  DIPs[0]     ; CLK        ; 4.401 ; 4.903 ; Rise       ; CLK             ;
+;  DIPs[1]     ; CLK        ; 3.219 ; 3.636 ; Rise       ; CLK             ;
+;  DIPs[2]     ; CLK        ; 3.089 ; 3.527 ; Rise       ; CLK             ;
+;  DIPs[3]     ; CLK        ; 1.112 ; 1.212 ; Rise       ; CLK             ;
+; Potencia[*]  ; CLK        ; 4.285 ; 4.786 ; Rise       ; CLK             ;
+;  Potencia[0] ; CLK        ; 4.159 ; 4.636 ; Rise       ; CLK             ;
+;  Potencia[1] ; CLK        ; 4.285 ; 4.786 ; Rise       ; CLK             ;
+; Tiempo[*]    ; CLK        ; 3.254 ; 3.758 ; Rise       ; CLK             ;
+;  Tiempo[0]   ; CLK        ; 3.254 ; 3.758 ; Rise       ; CLK             ;
+;  Tiempo[1]   ; CLK        ; 3.213 ; 3.720 ; Rise       ; CLK             ;
+;  Tiempo[2]   ; CLK        ; 2.913 ; 3.437 ; Rise       ; CLK             ;
+;  Tiempo[3]   ; CLK        ; 2.547 ; 3.030 ; Rise       ; CLK             ;
+; Zona[*]      ; CLK        ; 4.346 ; 4.847 ; Rise       ; CLK             ;
+;  Zona[0]     ; CLK        ; 4.220 ; 4.847 ; Rise       ; CLK             ;
+;  Zona[1]     ; CLK        ; 4.346 ; 4.637 ; Rise       ; CLK             ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Hold Times                                                                 ;
++--------------+------------+--------+--------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++--------------+------------+--------+--------+------------+-----------------+
+; DIPs[*]      ; CLK        ; 0.089  ; -0.019 ; Rise       ; CLK             ;
+;  DIPs[0]     ; CLK        ; -0.747 ; -1.360 ; Rise       ; CLK             ;
+;  DIPs[1]     ; CLK        ; -1.071 ; -1.630 ; Rise       ; CLK             ;
+;  DIPs[2]     ; CLK        ; -1.020 ; -1.580 ; Rise       ; CLK             ;
+;  DIPs[3]     ; CLK        ; 0.089  ; -0.019 ; Rise       ; CLK             ;
+; Potencia[*]  ; CLK        ; -0.781 ; -1.367 ; Rise       ; CLK             ;
+;  Potencia[0] ; CLK        ; -0.802 ; -1.407 ; Rise       ; CLK             ;
+;  Potencia[1] ; CLK        ; -0.781 ; -1.367 ; Rise       ; CLK             ;
+; Tiempo[*]    ; CLK        ; -0.621 ; -1.195 ; Rise       ; CLK             ;
+;  Tiempo[0]   ; CLK        ; -0.640 ; -1.217 ; Rise       ; CLK             ;
+;  Tiempo[1]   ; CLK        ; -0.621 ; -1.195 ; Rise       ; CLK             ;
+;  Tiempo[2]   ; CLK        ; -0.740 ; -1.351 ; Rise       ; CLK             ;
+;  Tiempo[3]   ; CLK        ; -0.692 ; -1.281 ; Rise       ; CLK             ;
+; Zona[*]      ; CLK        ; -0.709 ; -1.317 ; Rise       ; CLK             ;
+;  Zona[0]     ; CLK        ; -0.960 ; -1.609 ; Rise       ; CLK             ;
+;  Zona[1]     ; CLK        ; -0.709 ; -1.317 ; Rise       ; CLK             ;
++--------------+------------+--------+--------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Clock to Output Times                                                      ;
++----------------+------------+-------+-------+------------+-----------------+
+; Data Port      ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++----------------+------------+-------+-------+------------+-----------------+
+; LED[*]         ; CLK        ; 7.590 ; 7.585 ; Rise       ; CLK             ;
+;  LED[0]        ; CLK        ; 6.777 ; 6.774 ; Rise       ; CLK             ;
+;  LED[1]        ; CLK        ; 6.731 ; 6.669 ; Rise       ; CLK             ;
+;  LED[2]        ; CLK        ; 7.590 ; 7.585 ; Rise       ; CLK             ;
+;  LED[3]        ; CLK        ; 6.684 ; 6.635 ; Rise       ; CLK             ;
+;  LED[4]        ; CLK        ; 6.420 ; 6.415 ; Rise       ; CLK             ;
+;  LED[5]        ; CLK        ; 6.305 ; 6.256 ; Rise       ; CLK             ;
+;  LED[6]        ; CLK        ; 6.200 ; 6.134 ; Rise       ; CLK             ;
+;  LED[7]        ; CLK        ; 5.927 ; 5.867 ; Rise       ; CLK             ;
+; Tiempo_Out[*]  ; CLK        ; 6.960 ; 6.916 ; Rise       ; CLK             ;
+;  Tiempo_Out[0] ; CLK        ; 6.960 ; 6.916 ; Rise       ; CLK             ;
+;  Tiempo_Out[1] ; CLK        ; 6.476 ; 6.425 ; Rise       ; CLK             ;
+;  Tiempo_Out[2] ; CLK        ; 6.638 ; 6.571 ; Rise       ; CLK             ;
+;  Tiempo_Out[3] ; CLK        ; 6.923 ; 6.879 ; Rise       ; CLK             ;
++----------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                              ;
++----------------+------------+-------+-------+------------+-----------------+
+; Data Port      ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++----------------+------------+-------+-------+------------+-----------------+
+; LED[*]         ; CLK        ; 3.352 ; 3.389 ; Rise       ; CLK             ;
+;  LED[0]        ; CLK        ; 3.975 ; 4.034 ; Rise       ; CLK             ;
+;  LED[1]        ; CLK        ; 3.771 ; 3.833 ; Rise       ; CLK             ;
+;  LED[2]        ; CLK        ; 4.398 ; 4.483 ; Rise       ; CLK             ;
+;  LED[3]        ; CLK        ; 3.812 ; 3.828 ; Rise       ; CLK             ;
+;  LED[4]        ; CLK        ; 3.686 ; 3.720 ; Rise       ; CLK             ;
+;  LED[5]        ; CLK        ; 3.613 ; 3.627 ; Rise       ; CLK             ;
+;  LED[6]        ; CLK        ; 3.481 ; 3.529 ; Rise       ; CLK             ;
+;  LED[7]        ; CLK        ; 3.352 ; 3.389 ; Rise       ; CLK             ;
+; Tiempo_Out[*]  ; CLK        ; 3.660 ; 3.726 ; Rise       ; CLK             ;
+;  Tiempo_Out[0] ; CLK        ; 3.962 ; 4.006 ; Rise       ; CLK             ;
+;  Tiempo_Out[1] ; CLK        ; 3.660 ; 3.726 ; Rise       ; CLK             ;
+;  Tiempo_Out[2] ; CLK        ; 3.741 ; 3.809 ; Rise       ; CLK             ;
+;  Tiempo_Out[3] ; CLK        ; 3.929 ; 3.973 ; Rise       ; CLK             ;
++----------------+------------+-------+-------+------------+-----------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Board Trace Model Assignments                                                                                                                                                                                                                                                                                                                                                                                    ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+; Pin           ; I/O Standard ; Near Tline Length ; Near Tline L per Length ; Near Tline C per Length ; Near Series R ; Near Differential R ; Near Pull-up R ; Near Pull-down R ; Near C ; Far Tline Length ; Far Tline L per Length ; Far Tline C per Length ; Far Series R ; Far Pull-up R ; Far Pull-down R ; Far C ; Termination Voltage ; Far Differential R ; EBD File Name ; EBD Signal Name ; EBD Far-end ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+; Tiempo_Out[0] ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; Tiempo_Out[1] ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; Tiempo_Out[2] ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; Tiempo_Out[3] ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; LED[0]        ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; LED[1]        ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; LED[2]        ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; LED[3]        ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; LED[4]        ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; LED[5]        ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; LED[6]        ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; LED[7]        ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ~ALTERA_NCEO~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 in              ; 0 H/in                  ; 0 F/in                  ; short         ; -                   ; open           ; open             ; open   ; 0 in             ; 0 H/in                 ; 0 F/in                 ; short        ; open          ; open            ; open  ; 0 V                 ; -                  ; n/a           ; n/a             ; n/a         ;
++---------------+--------------+-------------------+-------------------------+-------------------------+---------------+---------------------+----------------+------------------+--------+------------------+------------------------+------------------------+--------------+---------------+-----------------+-------+---------------------+--------------------+---------------+-----------------+-------------+
+
+
++-------------------------------------------------------------------+
+; Input Transition Times                                            ;
++----------------+--------------+-----------------+-----------------+
+; Pin            ; I/O Standard ; 10-90 Rise Time ; 90-10 Fall Time ;
++----------------+--------------+-----------------+-----------------+
+; DIPs[0]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; Tiempo[3]      ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; Tiempo[2]      ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; Tiempo[0]      ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; Tiempo[1]      ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; CLK            ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; Zona[0]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; Zona[1]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; Potencia[0]    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; Potencia[1]    ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DIPs[1]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DIPs[2]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; DIPs[3]        ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_DATA0~ ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_ASDO~  ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
+; ~ALTERA_NCSO~  ; 2.5 V        ; 2000 ps         ; 2000 ps         ;
++----------------+--------------+-----------------+-----------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Slow 1200mv 0c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Tiempo_Out[0] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 5.16e-09 V                   ; 2.37 V              ; -0.00861 V          ; 0.168 V                              ; 0.038 V                              ; 6.79e-10 s                  ; 6.49e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 5.16e-09 V                  ; 2.37 V             ; -0.00861 V         ; 0.168 V                             ; 0.038 V                             ; 6.79e-10 s                 ; 6.49e-10 s                 ; No                        ; Yes                       ;
+; Tiempo_Out[1] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.29e-09 V                   ; 2.39 V              ; -0.00317 V          ; 0.179 V                              ; 0.007 V                              ; 4.7e-10 s                   ; 4.72e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 7.29e-09 V                  ; 2.39 V             ; -0.00317 V         ; 0.179 V                             ; 0.007 V                             ; 4.7e-10 s                  ; 4.72e-10 s                 ; No                        ; Yes                       ;
+; Tiempo_Out[2] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.29e-09 V                   ; 2.39 V              ; -0.00317 V          ; 0.179 V                              ; 0.007 V                              ; 4.7e-10 s                   ; 4.72e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 7.29e-09 V                  ; 2.39 V             ; -0.00317 V         ; 0.179 V                             ; 0.007 V                             ; 4.7e-10 s                  ; 4.72e-10 s                 ; No                        ; Yes                       ;
+; Tiempo_Out[3] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 5.16e-09 V                   ; 2.37 V              ; -0.00861 V          ; 0.168 V                              ; 0.038 V                              ; 6.79e-10 s                  ; 6.49e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 5.16e-09 V                  ; 2.37 V             ; -0.00861 V         ; 0.168 V                             ; 0.038 V                             ; 6.79e-10 s                 ; 6.49e-10 s                 ; No                        ; Yes                       ;
+; LED[0]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.29e-09 V                   ; 2.34 V              ; -0.00668 V          ; 0.218 V                              ; 0.076 V                              ; 1.92e-09 s                  ; 1.81e-09 s                  ; No                         ; Yes                        ; 2.32 V                      ; 7.29e-09 V                  ; 2.34 V             ; -0.00668 V         ; 0.218 V                             ; 0.076 V                             ; 1.92e-09 s                 ; 1.81e-09 s                 ; No                        ; Yes                       ;
+; LED[1]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.29e-09 V                   ; 2.39 V              ; -0.00339 V          ; 0.206 V                              ; 0.007 V                              ; 2.77e-10 s                  ; 3.24e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 7.29e-09 V                  ; 2.39 V             ; -0.00339 V         ; 0.206 V                             ; 0.007 V                             ; 2.77e-10 s                 ; 3.24e-10 s                 ; Yes                       ; Yes                       ;
+; LED[2]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.29e-09 V                   ; 2.34 V              ; -0.00668 V          ; 0.218 V                              ; 0.076 V                              ; 1.92e-09 s                  ; 1.81e-09 s                  ; No                         ; Yes                        ; 2.32 V                      ; 7.29e-09 V                  ; 2.34 V             ; -0.00668 V         ; 0.218 V                             ; 0.076 V                             ; 1.92e-09 s                 ; 1.81e-09 s                 ; No                        ; Yes                       ;
+; LED[3]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 5.16e-09 V                   ; 2.37 V              ; -0.00861 V          ; 0.168 V                              ; 0.038 V                              ; 6.79e-10 s                  ; 6.49e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 5.16e-09 V                  ; 2.37 V             ; -0.00861 V         ; 0.168 V                             ; 0.038 V                             ; 6.79e-10 s                 ; 6.49e-10 s                 ; No                        ; Yes                       ;
+; LED[4]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 5.16e-09 V                   ; 2.37 V              ; -0.00861 V          ; 0.168 V                              ; 0.038 V                              ; 6.79e-10 s                  ; 6.49e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 5.16e-09 V                  ; 2.37 V             ; -0.00861 V         ; 0.168 V                             ; 0.038 V                             ; 6.79e-10 s                 ; 6.49e-10 s                 ; No                        ; Yes                       ;
+; LED[5]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 5.16e-09 V                   ; 2.37 V              ; -0.00861 V          ; 0.168 V                              ; 0.038 V                              ; 6.79e-10 s                  ; 6.49e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 5.16e-09 V                  ; 2.37 V             ; -0.00861 V         ; 0.168 V                             ; 0.038 V                             ; 6.79e-10 s                 ; 6.49e-10 s                 ; No                        ; Yes                       ;
+; LED[6]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 5.16e-09 V                   ; 2.4 V               ; -0.00557 V          ; 0.238 V                              ; 0.014 V                              ; 2.9e-10 s                   ; 3.48e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 5.16e-09 V                  ; 2.4 V              ; -0.00557 V         ; 0.238 V                             ; 0.014 V                             ; 2.9e-10 s                  ; 3.48e-10 s                 ; No                        ; Yes                       ;
+; LED[7]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.29e-09 V                   ; 2.39 V              ; -0.00339 V          ; 0.206 V                              ; 0.007 V                              ; 2.77e-10 s                  ; 3.24e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 7.29e-09 V                  ; 2.39 V             ; -0.00339 V         ; 0.206 V                             ; 0.007 V                             ; 2.77e-10 s                 ; 3.24e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_NCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 4.76e-09 V                   ; 2.4 V               ; -0.034 V            ; 0.102 V                              ; 0.065 V                              ; 2.49e-10 s                  ; 3.49e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 4.76e-09 V                  ; 2.4 V              ; -0.034 V           ; 0.102 V                             ; 0.065 V                             ; 2.49e-10 s                 ; 3.49e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 5.94e-09 V                   ; 2.39 V              ; -0.0344 V           ; 0.156 V                              ; 0.089 V                              ; 2.68e-10 s                  ; 2.6e-10 s                   ; Yes                        ; Yes                        ; 2.32 V                      ; 5.94e-09 V                  ; 2.39 V             ; -0.0344 V          ; 0.156 V                             ; 0.089 V                             ; 2.68e-10 s                 ; 2.6e-10 s                  ; Yes                       ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Slow 1200mv 85c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Tiempo_Out[0] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 8.13e-07 V                   ; 2.35 V              ; -0.00662 V          ; 0.129 V                              ; 0.049 V                              ; 8.55e-10 s                  ; 8.01e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 8.13e-07 V                  ; 2.35 V             ; -0.00662 V         ; 0.129 V                             ; 0.049 V                             ; 8.55e-10 s                 ; 8.01e-10 s                 ; No                        ; Yes                       ;
+; Tiempo_Out[1] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.21e-06 V                   ; 2.36 V              ; -0.00833 V          ; 0.113 V                              ; 0.035 V                              ; 6.32e-10 s                  ; 5.89e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 1.21e-06 V                  ; 2.36 V             ; -0.00833 V         ; 0.113 V                             ; 0.035 V                             ; 6.32e-10 s                 ; 5.89e-10 s                 ; No                        ; Yes                       ;
+; Tiempo_Out[2] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.21e-06 V                   ; 2.36 V              ; -0.00833 V          ; 0.113 V                              ; 0.035 V                              ; 6.32e-10 s                  ; 5.89e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 1.21e-06 V                  ; 2.36 V             ; -0.00833 V         ; 0.113 V                             ; 0.035 V                             ; 6.32e-10 s                 ; 5.89e-10 s                 ; No                        ; Yes                       ;
+; Tiempo_Out[3] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 8.13e-07 V                   ; 2.35 V              ; -0.00662 V          ; 0.129 V                              ; 0.049 V                              ; 8.55e-10 s                  ; 8.01e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 8.13e-07 V                  ; 2.35 V             ; -0.00662 V         ; 0.129 V                             ; 0.049 V                             ; 8.55e-10 s                 ; 8.01e-10 s                 ; No                        ; Yes                       ;
+; LED[0]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.21e-06 V                   ; 2.33 V              ; -0.00286 V          ; 0.193 V                              ; 0.042 V                              ; 2.32e-09 s                  ; 2.21e-09 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 1.21e-06 V                  ; 2.33 V             ; -0.00286 V         ; 0.193 V                             ; 0.042 V                             ; 2.32e-09 s                 ; 2.21e-09 s                 ; Yes                       ; Yes                       ;
+; LED[1]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.21e-06 V                   ; 2.37 V              ; -0.00606 V          ; 0.107 V                              ; 0.021 V                              ; 4.26e-10 s                  ; 4.03e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 1.21e-06 V                  ; 2.37 V             ; -0.00606 V         ; 0.107 V                             ; 0.021 V                             ; 4.26e-10 s                 ; 4.03e-10 s                 ; Yes                       ; Yes                       ;
+; LED[2]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.21e-06 V                   ; 2.33 V              ; -0.00286 V          ; 0.193 V                              ; 0.042 V                              ; 2.32e-09 s                  ; 2.21e-09 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 1.21e-06 V                  ; 2.33 V             ; -0.00286 V         ; 0.193 V                             ; 0.042 V                             ; 2.32e-09 s                 ; 2.21e-09 s                 ; Yes                       ; Yes                       ;
+; LED[3]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 8.13e-07 V                   ; 2.35 V              ; -0.00662 V          ; 0.129 V                              ; 0.049 V                              ; 8.55e-10 s                  ; 8.01e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 8.13e-07 V                  ; 2.35 V             ; -0.00662 V         ; 0.129 V                             ; 0.049 V                             ; 8.55e-10 s                 ; 8.01e-10 s                 ; No                        ; Yes                       ;
+; LED[4]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 8.13e-07 V                   ; 2.35 V              ; -0.00662 V          ; 0.129 V                              ; 0.049 V                              ; 8.55e-10 s                  ; 8.01e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 8.13e-07 V                  ; 2.35 V             ; -0.00662 V         ; 0.129 V                             ; 0.049 V                             ; 8.55e-10 s                 ; 8.01e-10 s                 ; No                        ; Yes                       ;
+; LED[5]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 8.13e-07 V                   ; 2.35 V              ; -0.00662 V          ; 0.129 V                              ; 0.049 V                              ; 8.55e-10 s                  ; 8.01e-10 s                  ; No                         ; Yes                        ; 2.32 V                      ; 8.13e-07 V                  ; 2.35 V             ; -0.00662 V         ; 0.129 V                             ; 0.049 V                             ; 8.55e-10 s                 ; 8.01e-10 s                 ; No                        ; Yes                       ;
+; LED[6]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 8.13e-07 V                   ; 2.36 V              ; -0.00623 V          ; 0.121 V                              ; 0.03 V                               ; 4.4e-10 s                   ; 4.28e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 8.13e-07 V                  ; 2.36 V             ; -0.00623 V         ; 0.121 V                             ; 0.03 V                              ; 4.4e-10 s                  ; 4.28e-10 s                 ; Yes                       ; Yes                       ;
+; LED[7]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 1.21e-06 V                   ; 2.37 V              ; -0.00606 V          ; 0.107 V                              ; 0.021 V                              ; 4.26e-10 s                  ; 4.03e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 1.21e-06 V                  ; 2.37 V             ; -0.00606 V         ; 0.107 V                             ; 0.021 V                             ; 4.26e-10 s                 ; 4.03e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_NCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 7.93e-07 V                   ; 2.37 V              ; -0.0278 V           ; 0.106 V                              ; 0.115 V                              ; 2.69e-10 s                  ; 4.05e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 7.93e-07 V                  ; 2.37 V             ; -0.0278 V          ; 0.106 V                             ; 0.115 V                             ; 2.69e-10 s                 ; 4.05e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.32 V                       ; 9.76e-07 V                   ; 2.36 V              ; -0.00439 V          ; 0.088 V                              ; 0.007 V                              ; 4.05e-10 s                  ; 3.35e-10 s                  ; Yes                        ; Yes                        ; 2.32 V                      ; 9.76e-07 V                  ; 2.36 V             ; -0.00439 V         ; 0.088 V                             ; 0.007 V                             ; 4.05e-10 s                 ; 3.35e-10 s                 ; Yes                       ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Signal Integrity Metrics (Fast 1200mv 0c Model)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Pin           ; I/O Standard ; Board Delay on Rise ; Board Delay on Fall ; Steady State Voh at FPGA Pin ; Steady State Vol at FPGA Pin ; Voh Max at FPGA Pin ; Vol Min at FPGA Pin ; Ringback Voltage on Rise at FPGA Pin ; Ringback Voltage on Fall at FPGA Pin ; 10-90 Rise Time at FPGA Pin ; 90-10 Fall Time at FPGA Pin ; Monotonic Rise at FPGA Pin ; Monotonic Fall at FPGA Pin ; Steady State Voh at Far-end ; Steady State Vol at Far-end ; Voh Max at Far-end ; Vol Min at Far-end ; Ringback Voltage on Rise at Far-end ; Ringback Voltage on Fall at Far-end ; 10-90 Rise Time at Far-end ; 90-10 Fall Time at Far-end ; Monotonic Rise at Far-end ; Monotonic Fall at Far-end ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+; Tiempo_Out[0] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.16e-08 V                   ; 2.71 V              ; -0.0171 V           ; 0.273 V                              ; 0.065 V                              ; 4.95e-10 s                  ; 5.37e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 3.16e-08 V                  ; 2.71 V             ; -0.0171 V          ; 0.273 V                             ; 0.065 V                             ; 4.95e-10 s                 ; 5.37e-10 s                 ; No                        ; Yes                       ;
+; Tiempo_Out[1] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.66e-08 V                   ; 2.72 V              ; -0.0215 V           ; 0.161 V                              ; 0.061 V                              ; 4.44e-10 s                  ; 4.06e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 4.66e-08 V                  ; 2.72 V             ; -0.0215 V          ; 0.161 V                             ; 0.061 V                             ; 4.44e-10 s                 ; 4.06e-10 s                 ; No                        ; Yes                       ;
+; Tiempo_Out[2] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.66e-08 V                   ; 2.72 V              ; -0.0215 V           ; 0.161 V                              ; 0.061 V                              ; 4.44e-10 s                  ; 4.06e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 4.66e-08 V                  ; 2.72 V             ; -0.0215 V          ; 0.161 V                             ; 0.061 V                             ; 4.44e-10 s                 ; 4.06e-10 s                 ; No                        ; Yes                       ;
+; Tiempo_Out[3] ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.16e-08 V                   ; 2.71 V              ; -0.0171 V           ; 0.273 V                              ; 0.065 V                              ; 4.95e-10 s                  ; 5.37e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 3.16e-08 V                  ; 2.71 V             ; -0.0171 V          ; 0.273 V                             ; 0.065 V                             ; 4.95e-10 s                 ; 5.37e-10 s                 ; No                        ; Yes                       ;
+; LED[0]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.66e-08 V                   ; 2.65 V              ; -0.0115 V           ; 0.219 V                              ; 0.115 V                              ; 1.64e-09 s                  ; 1.57e-09 s                  ; No                         ; Yes                        ; 2.62 V                      ; 4.66e-08 V                  ; 2.65 V             ; -0.0115 V          ; 0.219 V                             ; 0.115 V                             ; 1.64e-09 s                 ; 1.57e-09 s                 ; No                        ; Yes                       ;
+; LED[1]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.66e-08 V                   ; 2.73 V              ; -0.0205 V           ; 0.17 V                               ; 0.027 V                              ; 2.58e-10 s                  ; 2.57e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 4.66e-08 V                  ; 2.73 V             ; -0.0205 V          ; 0.17 V                              ; 0.027 V                             ; 2.58e-10 s                 ; 2.57e-10 s                 ; Yes                       ; Yes                       ;
+; LED[2]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.66e-08 V                   ; 2.65 V              ; -0.0115 V           ; 0.219 V                              ; 0.115 V                              ; 1.64e-09 s                  ; 1.57e-09 s                  ; No                         ; Yes                        ; 2.62 V                      ; 4.66e-08 V                  ; 2.65 V             ; -0.0115 V          ; 0.219 V                             ; 0.115 V                             ; 1.64e-09 s                 ; 1.57e-09 s                 ; No                        ; Yes                       ;
+; LED[3]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.16e-08 V                   ; 2.71 V              ; -0.0171 V           ; 0.273 V                              ; 0.065 V                              ; 4.95e-10 s                  ; 5.37e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 3.16e-08 V                  ; 2.71 V             ; -0.0171 V          ; 0.273 V                             ; 0.065 V                             ; 4.95e-10 s                 ; 5.37e-10 s                 ; No                        ; Yes                       ;
+; LED[4]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.16e-08 V                   ; 2.71 V              ; -0.0171 V           ; 0.273 V                              ; 0.065 V                              ; 4.95e-10 s                  ; 5.37e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 3.16e-08 V                  ; 2.71 V             ; -0.0171 V          ; 0.273 V                             ; 0.065 V                             ; 4.95e-10 s                 ; 5.37e-10 s                 ; No                        ; Yes                       ;
+; LED[5]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.16e-08 V                   ; 2.71 V              ; -0.0171 V           ; 0.273 V                              ; 0.065 V                              ; 4.95e-10 s                  ; 5.37e-10 s                  ; No                         ; Yes                        ; 2.62 V                      ; 3.16e-08 V                  ; 2.71 V             ; -0.0171 V          ; 0.273 V                             ; 0.065 V                             ; 4.95e-10 s                 ; 5.37e-10 s                 ; No                        ; Yes                       ;
+; LED[6]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.16e-08 V                   ; 2.72 V              ; -0.0199 V           ; 0.186 V                              ; 0.027 V                              ; 2.63e-10 s                  ; 2.76e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 3.16e-08 V                  ; 2.72 V             ; -0.0199 V          ; 0.186 V                             ; 0.027 V                             ; 2.63e-10 s                 ; 2.76e-10 s                 ; Yes                       ; Yes                       ;
+; LED[7]        ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 4.66e-08 V                   ; 2.73 V              ; -0.0205 V           ; 0.17 V                               ; 0.027 V                              ; 2.58e-10 s                  ; 2.57e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 4.66e-08 V                  ; 2.73 V             ; -0.0205 V          ; 0.17 V                              ; 0.027 V                             ; 2.58e-10 s                 ; 2.57e-10 s                 ; Yes                       ; Yes                       ;
+; ~ALTERA_NCEO~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.06e-08 V                   ; 2.86 V              ; -0.0341 V           ; 0.364 V                              ; 0.046 V                              ; 1.17e-10 s                  ; 2.6e-10 s                   ; No                         ; Yes                        ; 2.62 V                      ; 3.06e-08 V                  ; 2.86 V             ; -0.0341 V          ; 0.364 V                             ; 0.046 V                             ; 1.17e-10 s                 ; 2.6e-10 s                  ; No                        ; Yes                       ;
+; ~ALTERA_DCLK~ ; 2.5 V        ; 0 s                 ; 0 s                 ; 2.62 V                       ; 3.81e-08 V                   ; 2.72 V              ; -0.0542 V           ; 0.144 V                              ; 0.087 V                              ; 2.55e-10 s                  ; 2.14e-10 s                  ; Yes                        ; Yes                        ; 2.62 V                      ; 3.81e-08 V                  ; 2.72 V             ; -0.0542 V          ; 0.144 V                             ; 0.087 V                             ; 2.55e-10 s                 ; 2.14e-10 s                 ; Yes                       ; Yes                       ;
++---------------+--------------+---------------------+---------------------+------------------------------+------------------------------+---------------------+---------------------+--------------------------------------+--------------------------------------+-----------------------------+-----------------------------+----------------------------+----------------------------+-----------------------------+-----------------------------+--------------------+--------------------+-------------------------------------+-------------------------------------+----------------------------+----------------------------+---------------------------+---------------------------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK        ; CLK      ; 7986     ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; CLK        ; CLK      ; 7986     ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 12    ; 12   ;
+; Unconstrained Input Port Paths  ; 278   ; 278  ;
+; Unconstrained Output Ports      ; 12    ; 12   ;
+; Unconstrained Output Port Paths ; 12    ; 12   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Wed Jan 10 23:29:16 2024
+Info: Command: quartus_sta practicaFinal -c practicaFinal
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'practicaFinal.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name CLK CLK
+Info (332143): No user constrained clock uncertainty found in the design. Calling "derive_clock_uncertainty"
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in TimeQuest to see clock uncertainties.
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow 1200mV 85C Model
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the TimeQuest Timing Analyzer.
+Info (332146): Worst-case setup slack is -3.469
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -3.469      -291.051 CLK 
+Info (332146): Worst-case hold slack is 0.341
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.341         0.000 CLK 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -3.000
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -3.000      -111.000 CLK 
+Info: Analyzing Slow 1200mV 0C Model
+Info (334003): Started post-fitting delay annotation
+Info (334004): Delay annotation completed successfully
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in TimeQuest to see clock uncertainties.
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the TimeQuest Timing Analyzer.
+Info (332146): Worst-case setup slack is -2.990
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -2.990      -253.721 CLK 
+Info (332146): Worst-case hold slack is 0.297
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.297         0.000 CLK 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -3.000
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -3.000      -111.000 CLK 
+Info: Analyzing Fast 1200mV 0C Model
+Info (332123): Deriving Clock Uncertainty. Please refer to report_sdc in TimeQuest to see clock uncertainties.
+Critical Warning (332148): Timing requirements not met
+    Info (11105): For recommendations on closing timing, run Report Timing Closure Recommendations in the TimeQuest Timing Analyzer.
+Info (332146): Worst-case setup slack is -1.519
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.519      -114.894 CLK 
+Info (332146): Worst-case hold slack is 0.178
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.178         0.000 CLK 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -3.000
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -3.000      -115.404 CLK 
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 5 warnings
+    Info: Peak virtual memory: 4610 megabytes
+    Info: Processing ended: Wed Jan 10 23:29:19 2024
+    Info: Elapsed time: 00:00:03
+    Info: Total CPU time (on all processors): 00:00:01
+
+

@@ -1,0 +1,25 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 6-1\simulation\modelsim
+vcontador1
+!i10b 1
+!s100 [_`S8RKd:623g@ZGJ=]TL2
+IdlM17LGIciFAGC]75T?7o3
+VIUd9nnE`eFW;Ba5dlK]O13
+Z1 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 6-1\simulation\modelsim
+w1698319422
+8Practica61.vo
+FPractica61.vo
+L0 31
+OV;L;10.1d;51
+r1
+!s85 0
+31
+!s108 1698319446.700000
+!s107 Practica61.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|Practica61.vo|
+!s101 -O0
+o-vlog01compat -work work -O0
+!s92 -vlog01compat -work work +incdir+. -O0

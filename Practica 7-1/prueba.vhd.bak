@@ -1,0 +1,110 @@
+-------------------------------------------------------------------------------
+--
+-- Title       : semaforo
+-- Design      : semaforo
+-- Author      : admin
+-- Company     : Tecnolog�a Electr�nica
+--
+-------------------------------------------------------------------------------
+--
+-- File        : semaforo.vhd
+-- Generated   : Wed Oct 17 11:12:58 2012
+-- From        : interface description file
+-- By          : Itf2Vhdl ver. 1.22
+--
+-------------------------------------------------------------------------------
+--
+-- Description : 
+--
+-------------------------------------------------------------------------------
+
+--{{ Section below this comment is automatically maintained
+--   and may be overwritten
+--{entity {semaforo} architecture {descripcion}}
+
+library IEEE;
+use IEEE.STD_LOGIC_1164.all;
+
+entity prueba is
+	
+end prueba;
+
+--}} End of automatically maintained section
+
+architecture descripcion of prueba is	  
+	component semaforo is
+		port(
+			reset : in STD_LOGIC;
+		 	clk : in STD_LOGIC;
+		 	sem_veh : out STD_LOGIC_VECTOR(0 to 2);
+		 	sem_peat : out STD_LOGIC;
+		 	boton: in std_logic 
+	     );	
+	end component; 	
+	--Creaci�n de los cables
+	signal reset : STD_LOGIC;
+	signal clk : STD_LOGIC;
+	signal 	sem_veh : STD_LOGIC_VECTOR(0 to 2);
+	signal	sem_peat : STD_LOGIC;
+	signal	boton: std_logic;	
+	
+BEGIN  
+	-- IMPORTANTE PARA SIMULAR EL BANCO DE PRUEBAS SE DEBE TENER:
+		-- EL NOMBRE DE LA ENTIDAD = COMPONENTE = PORT MAP
+	conexion_prueba: semaforo port map ( reset, clk, sem_veh, sem_peat, boton);
+	
+	CLK_IN: process
+		begin
+--		if end_sim = false then -� depende de esta se�al la simulaci�n
+		clk <= '0';
+		wait for 1 ns;
+		clk <='1';
+		wait for 1 ns;
+--		else
+--		wait; -- FIN DE LA SIMULACI�N
+--		end if;
+end process;	 
+
+activa_boton: process
+begin  
+	--if end_sim = false  then
+	      boton<='0';
+		  wait for 4 ns;
+		 boton<='1';
+		 wait for 2ns;	
+		  boton<='0';
+         WAIT UNTIL clk'event and reset = '1'; -- Hasta que no exista un evento de clk y sea uno se permanece en WAIT
+--      else
+--		wait; -- FIN DE LA SIMULACI�N
+--		end if;	
+end process;  
+
+
+    notificaciones: PROCESS
+	BEGIN 
+		   --espero que el sem_veh<="001" verde ;
+           WAIT FOR 2 ns;
+           ASSERT (not sem_veh="001") REPORT "mucho peligro" SEVERITY error; 
+		   
+		   --espero que el  sem_veh<="001";
+           WAIT FOR 1ns;
+           ASSERT (sem_veh="010") REPORT "espera" SEVERITY error;
+        
+          
+		   --espero que el  sem_veh<="001";
+           WAIT FOR 19 ns;
+           ASSERT (sem_veh="010") REPORT "peligro" SEVERITY error; 
+		   
+		   --espero que el sem_veh<="010";
+           WAIT FOR 5 ns;
+           ASSERT (sem_veh="001") REPORT "cuidadito" SEVERITY error;  
+		   
+		   --espero que el sem_veh<="100";
+           WAIT FOR 4 ns;
+           ASSERT (sem_veh="010") REPORT "adelante" SEVERITY error;
+		 
+         --WAIT;
+       END PROCESS;
+	   
+	
+END descripcion;

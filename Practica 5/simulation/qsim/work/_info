@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 5\simulation\qsim
+vselec_mayor
+Z1 !s100 FoY[]5Il;_8@]l^_d4lFC0
+Z2 IBFHPVV8zjnk=KN5NR3:K_3
+Z3 VYmJUe5V3@4BL_jbm`4k:20
+Z4 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 5\simulation\qsim
+Z5 w1698076014
+Z6 8Ejercicio1.vo
+Z7 FEjercicio1.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|Ejercicio1.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1698076016.758000
+Z12 !s107 Ejercicio1.vo|
+!s101 -O0
+vselec_mayor_vlg_check_tst
+!i10b 1
+Z13 !s100 92E5_2c?C<d`37CLJOQ_^1
+Z14 I[9nJi;mWnbJ5h3W7C<Z4C1
+Z15 VnkCj7X`R>6G[HClY8`dN[2
+R4
+Z16 w1698076013
+Z17 8Ejercicio1.vt
+Z18 FEjercicio1.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z19 !s108 1698076016.880000
+Z20 !s107 Ejercicio1.vt|
+Z21 !s90 -work|work|Ejercicio1.vt|
+!s101 -O0
+R10
+vselec_mayor_vlg_sample_tst
+!i10b 1
+Z22 !s100 0E`3H9EhDg8P<7_4IR?;93
+Z23 IOfTXo[ne`@>[e8c[EjPi=2
+Z24 Vj5]9XQ5m0PB:F;3mAe0X?3
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vselec_mayor_vlg_vec_tst
+!i10b 1
+Z25 !s100 zYVXH;>9CIdMFN^Ni<g362
+Z26 Id6>a3kYMaLFW:Cd8cDU:g1
+Z27 VWdb9S71nB1?6:<5<2A;Po3
+R4
+R16
+R17
+R18
+Z28 L0 236
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10

@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 7-1\simulation\qsim
+vmux
+Z1 Im1AP2U4o5]b9Pmk^BAI;53
+Z2 VOB@:kO;I7NPRW?hFQYihY3
+Z3 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 7-1\simulation\qsim
+Z4 w1698926989
+Z5 8multiplexor.vo
+Z6 Fmultiplexor.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+!i10b 1
+Z9 !s100 `AaBaNimHLX[hPZng4hDd1
+!s85 0
+Z10 !s108 1698926991.226000
+Z11 !s107 multiplexor.vo|
+Z12 !s90 -work|work|multiplexor.vo|
+!s101 -O0
+vmux_vlg_check_tst
+!i10b 1
+!s100 @3;H9zj8c?>bAV7U5;_ak1
+I>G<S2KThU`4WTj@ZR9c[e3
+VWWezJ<=bS`zTeL?1cZHk`0
+R3
+Z13 w1698926988
+Z14 8multiplexor.vt
+Z15 Fmultiplexor.vt
+L0 61
+R7
+r1
+!s85 0
+31
+Z16 !s108 1698926991.310000
+Z17 !s107 multiplexor.vt|
+Z18 !s90 -work|work|multiplexor.vt|
+!s101 -O0
+R8
+vmux_vlg_sample_tst
+!i10b 1
+!s100 5@LDS_P7f?4Ja^iS;mh_g1
+I`?ZR=_n9WOB5fn7T7:he31
+V?@dciB]b47K_hmLGRh8e_0
+R3
+R13
+R14
+R15
+L0 29
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+vmux_vlg_vec_tst
+!i10b 1
+!s100 c`eeO2RWjBlmXZ1FnmQLf1
+IUI9LlVD130hM1lMP6@a>Y1
+V=8nQnIn1KKR=fClWPAV0=2
+R3
+R13
+R14
+R15
+L0 209
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8

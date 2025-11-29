@@ -1,0 +1,32 @@
+|selec_mayor
+A[0] => ABx[0].DATAA
+A[0] => LessThan0.IN4
+A[1] => ABx[1].DATAA
+A[1] => LessThan0.IN3
+A[2] => ABx[2].DATAA
+A[2] => LessThan0.IN2
+A[3] => ABx[3].DATAA
+A[3] => LessThan0.IN1
+B[0] => ABx[0].DATAB
+B[0] => LessThan0.IN8
+B[1] => ABx[1].DATAB
+B[1] => LessThan0.IN7
+B[2] => ABx[2].DATAB
+B[2] => LessThan0.IN6
+B[3] => ABx[3].DATAB
+B[3] => LessThan0.IN5
+C[0] => Z.DATAB
+C[0] => LessThan1.IN8
+C[1] => Z.DATAB
+C[1] => LessThan1.IN7
+C[2] => Z.DATAB
+C[2] => LessThan1.IN6
+C[3] => Z.DATAB
+C[3] => LessThan1.IN5
+Valor_mayor[0] <= Z.DB_MAX_OUTPUT_PORT_TYPE
+Valor_mayor[1] <= Z.DB_MAX_OUTPUT_PORT_TYPE
+Valor_mayor[2] <= Z.DB_MAX_OUTPUT_PORT_TYPE
+Valor_mayor[3] <= Z.DB_MAX_OUTPUT_PORT_TYPE
+C_mayor <= LessThan1.DB_MAX_OUTPUT_PORT_TYPE
+
+

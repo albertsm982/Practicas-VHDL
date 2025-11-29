@@ -1,0 +1,12 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.all;
+use IEEE.STD_LOGIC_UNSIGNED.all;
+
+entity sistema is
+	port (
+		CLK, Reset, Permiso, asc_desc, Carga: in std_logic;
+		Valor_precarga : in std_logic_vector(5 downto 0);
+		Q : buffer std_logic_vector(5 downto 0)
+	);
+end entity;
+

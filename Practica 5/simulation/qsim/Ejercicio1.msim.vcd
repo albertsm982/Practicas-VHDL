@@ -1,0 +1,275 @@
+$comment
+	File created using the following command:
+		vcd file Ejercicio1.msim.vcd -direction
+$end
+$date
+	Mon Oct 23 17:46:57 2023
+$end
+$version
+	ModelSim Version 10.1d
+$end
+$timescale
+	1ps
+$end
+$scope module selec_mayor_vlg_vec_tst $end
+$var reg 4 ! A [3:0] $end
+$var reg 4 " B [3:0] $end
+$var reg 4 # C [3:0] $end
+$var wire 1 $ C_mayor $end
+$var wire 1 % Valor_mayor [3] $end
+$var wire 1 & Valor_mayor [2] $end
+$var wire 1 ' Valor_mayor [1] $end
+$var wire 1 ( Valor_mayor [0] $end
+$var wire 1 ) sampler $end
+$scope module i1 $end
+$var wire 1 * gnd $end
+$var wire 1 + vcc $end
+$var wire 1 , unknown $end
+$var tri1 1 - devclrn $end
+$var tri1 1 . devpor $end
+$var tri1 1 / devoe $end
+$var wire 1 0 A[1]~input_o $end
+$var wire 1 1 ~QUARTUS_CREATED_GND~I_combout $end
+$var wire 1 2 A[3]~input_o $end
+$var wire 1 3 B[3]~input_o $end
+$var wire 1 4 ABx[3]~3_combout $end
+$var wire 1 5 C[3]~input_o $end
+$var wire 1 6 A[2]~input_o $end
+$var wire 1 7 B[2]~input_o $end
+$var wire 1 8 ABx[2]~2_combout $end
+$var wire 1 9 LessThan1~1_combout $end
+$var wire 1 : B[1]~input_o $end
+$var wire 1 ; B[0]~input_o $end
+$var wire 1 < A[0]~input_o $end
+$var wire 1 = LessThan0~0_combout $end
+$var wire 1 > LessThan0~2_combout $end
+$var wire 1 ? ABx[0]~0_combout $end
+$var wire 1 @ C[0]~input_o $end
+$var wire 1 A C[1]~input_o $end
+$var wire 1 B LessThan1~0_combout $end
+$var wire 1 C LessThan1~2_combout $end
+$var wire 1 D Z~0_combout $end
+$var wire 1 E LessThan0~1_combout $end
+$var wire 1 F ABx[1]~1_combout $end
+$var wire 1 G Z~1_combout $end
+$var wire 1 H C[2]~input_o $end
+$var wire 1 I Z~2_combout $end
+$var wire 1 J Z~3_combout $end
+$var wire 1 K LessThan1~3_combout $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b100 !
+b100 "
+b1100 #
+1$
+0(
+0'
+1&
+1%
+x)
+0*
+1+
+x,
+1-
+1.
+1/
+00
+01
+02
+03
+14
+15
+16
+17
+08
+09
+0:
+0;
+0<
+0=
+0>
+0?
+0@
+0A
+0B
+1C
+0D
+1E
+0F
+0G
+1H
+1I
+1J
+1K
+$end
+#40000
+b1100 !
+b1000 !
+b1010 !
+b1011 !
+1<
+10
+06
+12
+0)
+1?
+1F
+18
+0E
+04
+#80000
+b1100 "
+b1101 "
+b1001 !
+b1000 !
+0<
+00
+1;
+13
+1)
+1=
+0?
+0F
+08
+1>
+1?
+19
+0C
+1D
+0K
+1(
+0$
+#120000
+b0 !
+b100 !
+b110 !
+b111 !
+1<
+10
+16
+02
+0)
+0=
+#160000
+b1001 "
+b1011 "
+b1000 #
+b1001 #
+b11 "
+b11 !
+b1 !
+b0 !
+0<
+00
+06
+1@
+0H
+1:
+07
+03
+1)
+1=
+1F
+18
+0>
+1E
+09
+14
+1C
+1G
+0I
+1'
+0&
+0G
+1K
+0'
+1$
+#240000
+b111 "
+b101 "
+b1101 "
+0:
+17
+13
+0)
+0F
+08
+1>
+0E
+04
+0C
+1I
+1&
+0K
+0$
+#320000
+b1100 "
+b1000 #
+b1000 "
+b0 "
+0@
+0;
+07
+03
+1)
+0=
+0?
+18
+0>
+1E
+14
+1C
+0D
+0I
+0(
+0&
+1K
+1$
+#480000
+b0 #
+b10 #
+b11 #
+1@
+1A
+05
+0)
+1B
+19
+0C
+1D
+1G
+0J
+1(
+1'
+0%
+#640000
+b111 #
+b101 #
+b100 #
+0@
+0A
+1H
+1)
+0B
+09
+1C
+0D
+0G
+1I
+0(
+0'
+1&
+#650000
+b0 #
+0H
+0)
+19
+0C
+0I
+0&
+0K
+0$
+#1000000

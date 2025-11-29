@@ -1,0 +1,50 @@
+# Reading C:/altera/13.0sp1/modelsim_ase/tcl/vsim/pref.tcl 
+# do contador_run_msim_rtl_vhdl.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.0sp1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vcom -93 -work work {C:/Users/Usuario/Documents/UBU/Digitales/Practica 6-2/contador.vhd}
+# Model Technology ModelSim ALTERA vcom 10.1d Compiler 2012.11 Nov  2 2012
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Compiling entity contador
+# -- Compiling architecture fun_contador of contador
+# 
+vsim work.contador
+# vsim work.contador 
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading work.contador(fun_contador)
+add wave -position insertpoint  \
+sim:/contador/CLK \
+sim:/contador/Reset \
+sim:/contador/Permiso \
+sim:/contador/asc_desc \
+sim:/contador/Carga \
+sim:/contador/Valor_precarga \
+sim:/contador/Q
+force -freeze sim:/contador/CLK 1 0, 0 {1250 ps} -r {2.5 ns}
+force -freeze sim:/contador/Reset 1 0 -cancel {5 ns}
+force -freeze sim:/contador/Permiso 1 0 -cancel {60 ns}
+force -freeze sim:/contador/asc_desc 1 0 -cancel {30 ns}
+force -freeze sim:/contador/Carga 1 0 -cancel {50 ns}
+force -freeze sim:/contador/Valor_precarga(5) 1 0
+force -freeze sim:/contador/Valor_precarga(4) 1 0
+force -freeze sim:/contador/Valor_precarga(3) 1 0
+force -freeze sim:/contador/Valor_precarga(2) 1 0
+force -freeze sim:/contador/Valor_precarga(1) 1 0
+force -freeze sim:/contador/Valor_precarga(0) 1 0
+run

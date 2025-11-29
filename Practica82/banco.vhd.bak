@@ -1,0 +1,65 @@
+LIBRARY ieee;
+USE ieee.std_logic_1164.ALL;
+
+ENTITY Testbench_ControlAcceso IS
+END ENTITY Testbench_ControlAcceso;
+
+ARCHITECTURE Behavior OF Testbench_ControlAcceso IS
+    SIGNAL clk, reset, l0, l1, l2, Motor_Puerta, ALARMA: STD_LOGIC;
+    SIGNAL finished: BOOLEAN := FALSE;
+
+    COMPONENT ControlAcceso
+    PORT (
+        clk, reset: IN STD_LOGIC;
+        Motor_Puerta, ALARMA: OUT STD_LOGIC;
+        l0, l1, l2: IN STD_LOGIC
+    );
+    END COMPONENT;
+
+BEGIN
+    -- Generación de señales de reloj
+    PROCESS
+    BEGIN
+        clk <= '0';
+        WAIT FOR 5 ns;
+        clk <= '1';
+        WAIT FOR 5 ns;
+    END PROCESS;
+
+    -- Estímulos para las barreras láser
+    PROCESS
+    BEGIN
+        reset <= '1';
+        WAIT FOR 10 ns;
+        reset <= '0';
+
+        -- Escenario de prueba: Barrera l0 activa, l1 activa después de 10 ns, l2 activa después de 20 ns
+        l0 <= '1';
+        WAIT FOR 10 ns;
+        l1 <= '1';
+        WAIT FOR 10 ns;
+        l2 <= '1';
+        WAIT FOR 10 ns;
+
+        finished <= TRUE;  -- Marcar el final de la simulación
+    END PROCESS;
+
+    -- Instancia de la entidad bajo prueba
+    UUT: ControlAcceso PORT MAP (
+        clk => clk,
+        reset => reset,
+        Motor_Puerta => Motor_Puerta,
+        ALARMA => ALARMA,
+        l0 => l0,
+        l1 => l1,
+        l2 => l2
+    );
+
+    -- Proceso de finalización de la simulación
+    PROCESS
+    BEGIN
+        WAIT UNTIL finished;
+        ASSERT FALSE REPORT "Fin de la simulación" SEVERITY FAILURE;
+    END PROCESS;
+
+END ARCHITECTURE Behavior;

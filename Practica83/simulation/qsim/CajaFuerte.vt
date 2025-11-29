@@ -1,0 +1,318 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// *****************************************************************************
+// This file contains a Verilog test bench with test vectors .The test vectors  
+// are exported from a vector file in the Quartus Waveform Editor and apply to  
+// the top level entity of the current Quartus project .The user can use this   
+// testbench to simulate his design using a third-party simulation tool .       
+// *****************************************************************************
+// Generated on "11/14/2023 20:09:38"
+                                                                        
+// Verilog Self-Checking Test Bench (with test vectors) for design :    CajaFuerte
+// 
+// Simulation tool : 3rd Party
+// 
+
+`timescale 1 ps/ 1 ps
+module CajaFuerte_vlg_sample_tst(
+	CLK,
+	Reset,
+	sampler_tx
+);
+input  CLK;
+input  Reset;
+output sampler_tx;
+
+reg sample;
+time current_time;
+always @(CLK or Reset)
+                                                                                
+begin                                                 
+ if ($realtime > 0)                                   
+ begin                                                
+	if ($realtime == 0 || $realtime != current_time)  
+	begin									          
+		if (sample === 1'bx)                          
+			sample = 0;                               
+		else                                          
+			sample = ~sample;                         
+	end										          
+	current_time = $realtime;					      
+ end                                                  
+end                                                   
+
+assign sampler_tx = sample;
+endmodule
+
+module CajaFuerte_vlg_check_tst (
+	Alarma,
+	l0,
+	l1,
+	l2,
+	Motor_puerta,
+	sampler_rx
+);
+input  Alarma;
+input  l0;
+input  l1;
+input  l2;
+input  Motor_puerta;
+input sampler_rx;
+
+reg  Alarma_expected;
+reg  l0_expected;
+reg  l1_expected;
+reg  l2_expected;
+reg  Motor_puerta_expected;
+
+reg  Alarma_prev;
+reg  l0_prev;
+reg  l1_prev;
+reg  l2_prev;
+reg  Motor_puerta_prev;
+
+reg  Alarma_expected_prev;
+reg  l0_expected_prev;
+reg  l1_expected_prev;
+reg  l2_expected_prev;
+reg  Motor_puerta_expected_prev;
+
+reg  last_Alarma_exp;
+reg  last_l0_exp;
+reg  last_l1_exp;
+reg  last_l2_exp;
+reg  last_Motor_puerta_exp;
+
+reg trigger;
+
+integer i;
+integer nummismatches;
+
+reg [1:5] on_first_change ;
+
+
+initial
+begin
+trigger = 0;
+i = 0;
+nummismatches = 0;
+on_first_change = 5'b1;
+end
+
+// update real /o prevs
+
+always @(trigger)
+begin
+	Alarma_prev = Alarma;
+	l0_prev = l0;
+	l1_prev = l1;
+	l2_prev = l2;
+	Motor_puerta_prev = Motor_puerta;
+end
+
+// update expected /o prevs
+
+always @(trigger)
+begin
+	Alarma_expected_prev = Alarma_expected;
+	l0_expected_prev = l0_expected;
+	l1_expected_prev = l1_expected;
+	l2_expected_prev = l2_expected;
+	Motor_puerta_expected_prev = Motor_puerta_expected;
+end
+
+
+
+// expected Alarma
+initial
+begin
+	Alarma_expected = 1'bX;
+end 
+
+// expected l0
+initial
+begin
+	l0_expected = 1'bX;
+end 
+
+// expected l1
+initial
+begin
+	l1_expected = 1'bX;
+end 
+
+// expected l2
+initial
+begin
+	l2_expected = 1'bX;
+end 
+
+// expected Motor_puerta
+initial
+begin
+	Motor_puerta_expected = 1'bX;
+end 
+// generate trigger
+always @(Alarma_expected or Alarma or l0_expected or l0 or l1_expected or l1 or l2_expected or l2 or Motor_puerta_expected or Motor_puerta)
+begin
+	trigger <= ~trigger;
+end
+
+always @(posedge sampler_rx or negedge sampler_rx)
+begin
+`ifdef debug_tbench
+	$display("Scanning pattern %d @time = %t",i,$realtime );
+	i = i + 1;
+	$display("| expected Alarma = %b | expected l0 = %b | expected l1 = %b | expected l2 = %b | expected Motor_puerta = %b | ",Alarma_expected_prev,l0_expected_prev,l1_expected_prev,l2_expected_prev,Motor_puerta_expected_prev);
+	$display("| real Alarma = %b | real l0 = %b | real l1 = %b | real l2 = %b | real Motor_puerta = %b | ",Alarma_prev,l0_prev,l1_prev,l2_prev,Motor_puerta_prev);
+`endif
+	if (
+		( Alarma_expected_prev !== 1'bx ) && ( Alarma_prev !== Alarma_expected_prev )
+		&& ((Alarma_expected_prev !== last_Alarma_exp) ||
+			on_first_change[1])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port Alarma :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", Alarma_expected_prev);
+		$display ("     Real value = %b", Alarma_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[1] = 1'b0;
+		last_Alarma_exp = Alarma_expected_prev;
+	end
+	if (
+		( l0_expected_prev !== 1'bx ) && ( l0_prev !== l0_expected_prev )
+		&& ((l0_expected_prev !== last_l0_exp) ||
+			on_first_change[2])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port l0 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", l0_expected_prev);
+		$display ("     Real value = %b", l0_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[2] = 1'b0;
+		last_l0_exp = l0_expected_prev;
+	end
+	if (
+		( l1_expected_prev !== 1'bx ) && ( l1_prev !== l1_expected_prev )
+		&& ((l1_expected_prev !== last_l1_exp) ||
+			on_first_change[3])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port l1 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", l1_expected_prev);
+		$display ("     Real value = %b", l1_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[3] = 1'b0;
+		last_l1_exp = l1_expected_prev;
+	end
+	if (
+		( l2_expected_prev !== 1'bx ) && ( l2_prev !== l2_expected_prev )
+		&& ((l2_expected_prev !== last_l2_exp) ||
+			on_first_change[4])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port l2 :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", l2_expected_prev);
+		$display ("     Real value = %b", l2_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[4] = 1'b0;
+		last_l2_exp = l2_expected_prev;
+	end
+	if (
+		( Motor_puerta_expected_prev !== 1'bx ) && ( Motor_puerta_prev !== Motor_puerta_expected_prev )
+		&& ((Motor_puerta_expected_prev !== last_Motor_puerta_exp) ||
+			on_first_change[5])
+	)
+	begin
+		$display ("ERROR! Vector Mismatch for output port Motor_puerta :: @time = %t",  $realtime);
+		$display ("     Expected value = %b", Motor_puerta_expected_prev);
+		$display ("     Real value = %b", Motor_puerta_prev);
+		nummismatches = nummismatches + 1;
+		on_first_change[5] = 1'b0;
+		last_Motor_puerta_exp = Motor_puerta_expected_prev;
+	end
+
+	trigger <= ~trigger;
+end
+initial 
+
+begin 
+$timeformat(-12,3," ps",6);
+#1000000;
+if (nummismatches > 0)
+	$display ("%d mismatched vectors : Simulation failed !",nummismatches);
+else
+	$display ("Simulation passed !");
+$finish;
+end 
+endmodule
+
+module CajaFuerte_vlg_vec_tst();
+// constants                                           
+// general purpose registers
+reg CLK;
+reg Reset;
+// wires                                               
+wire Alarma;
+wire l0;
+wire l1;
+wire l2;
+wire Motor_puerta;
+
+wire sampler;                             
+
+// assign statements (if any)                          
+CajaFuerte i1 (
+// port map - connection between master ports and signals/registers   
+	.Alarma(Alarma),
+	.CLK(CLK),
+	.l0(l0),
+	.l1(l1),
+	.l2(l2),
+	.Motor_puerta(Motor_puerta),
+	.Reset(Reset)
+);
+
+// CLK
+always
+begin
+	CLK = 1'b0;
+	CLK = #10000 1'b1;
+	#10000;
+end 
+
+// Reset
+initial
+begin
+	Reset = 1'b1;
+	Reset = #30000 1'b0;
+end 
+
+CajaFuerte_vlg_sample_tst tb_sample (
+	.CLK(CLK),
+	.Reset(Reset),
+	.sampler_tx(sampler)
+);
+
+CajaFuerte_vlg_check_tst tb_out(
+	.Alarma(Alarma),
+	.l0(l0),
+	.l1(l1),
+	.l2(l2),
+	.Motor_puerta(Motor_puerta),
+	.sampler_rx(sampler)
+);
+endmodule
+

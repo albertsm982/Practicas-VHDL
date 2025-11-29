@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 6-1\simulation\qsim
+vcontador1
+Z1 !s100 [_`S8RKd:623g@ZGJ=]TL2
+Z2 IPGI;hcdM`U0okgI04X:e^2
+Z3 VIUd9nnE`eFW;Ba5dlK]O13
+Z4 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 6-1\simulation\qsim
+Z5 w1698601787
+Z6 8Practica61.vo
+Z7 FPractica61.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|Practica61.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1698601788.666000
+Z12 !s107 Practica61.vo|
+!s101 -O0
+vcontador1_vlg_check_tst
+!i10b 1
+Z13 !s100 NzWne2BY^;?Q<GiZGSXSE0
+Z14 I^KFJ3WeWo7Rii<zjN^Vc=2
+Z15 Vi4Ei<YcU2g;flN:ZY^62:2
+R4
+Z16 w1698601786
+Z17 8Practica61.vt
+Z18 FPractica61.vt
+L0 57
+R8
+r1
+!s85 0
+31
+Z19 !s108 1698601788.763000
+Z20 !s107 Practica61.vt|
+Z21 !s90 -work|work|Practica61.vt|
+!s101 -O0
+R10
+vcontador1_vlg_sample_tst
+!i10b 1
+Z22 !s100 10NFkfE:nP41k=OkOzbE72
+Z23 I>Hl<=AP4Kb<zRZIAbgj4S3
+Z24 V6hKK^?>3kEM`93O<38`;E2
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vcontador1_vlg_vec_tst
+!i10b 1
+!s100 8:n81fnfLb5A[N4hZ1m;N0
+IDKj:<mmmnNEJFcO;ROaTc2
+Z25 Voo?OghBW>R=I=WgeSCI^g3
+R4
+R16
+R17
+R18
+Z26 L0 241
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10

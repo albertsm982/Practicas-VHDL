@@ -1,0 +1,450 @@
+// Copyright (C) 1991-2013 Altera Corporation
+// Your use of Altera Corporation's design tools, logic functions 
+// and other software and tools, and its AMPP partner logic 
+// functions, and any output files from any of the foregoing 
+// (including device programming or simulation files), and any 
+// associated documentation or information are expressly subject 
+// to the terms and conditions of the Altera Program License 
+// Subscription Agreement, Altera MegaCore Function License 
+// Agreement, or other applicable license agreement, including, 
+// without limitation, that your use is for the sole purpose of 
+// programming logic devices manufactured by Altera and sold by 
+// Altera or its authorized distributors.  Please refer to the 
+// applicable agreement for further details.
+
+// VENDOR "Altera"
+// PROGRAM "Quartus II 64-Bit"
+// VERSION "Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition"
+
+// DATE "11/22/2023 00:31:34"
+
+// 
+// Device: Altera EP4CGX15BF14C6 Package FBGA169
+// 
+
+// 
+// This Verilog file should be used for ModelSim-Altera (Verilog) only
+// 
+
+`timescale 1 ps/ 1 ps
+
+module circuitos_varios (
+	QD,
+	SER,
+	A,
+	B,
+	LD,
+	D,
+	C,
+	CLRN,
+	ST,
+	CLK,
+	QB,
+	QC,
+	QA,
+	QDN);
+output 	QD;
+input 	SER;
+input 	A;
+input 	B;
+input 	LD;
+input 	D;
+input 	C;
+input 	CLRN;
+input 	ST;
+input 	CLK;
+output 	QB;
+output 	QC;
+output 	QA;
+output 	QDN;
+
+// Design Ports Information
+// QD	=>  Location: PIN_N12,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// QB	=>  Location: PIN_K10,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// QC	=>  Location: PIN_N10,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// QA	=>  Location: PIN_N11,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// QDN	=>  Location: PIN_M11,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// CLK	=>  Location: PIN_J7,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// D	=>  Location: PIN_K11,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// LD	=>  Location: PIN_N13,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// CLRN	=>  Location: PIN_J6,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// ST	=>  Location: PIN_K12,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// B	=>  Location: PIN_L12,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// C	=>  Location: PIN_L11,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// A	=>  Location: PIN_L9,	 I/O Standard: 2.5 V,	 Current Strength: Default
+// SER	=>  Location: PIN_M13,	 I/O Standard: 2.5 V,	 Current Strength: Default
+
+
+wire gnd;
+wire vcc;
+wire unknown;
+
+assign gnd = 1'b0;
+assign vcc = 1'b1;
+assign unknown = 1'bx;
+
+tri1 devclrn;
+tri1 devpor;
+tri1 devoe;
+wire \QD~output_o ;
+wire \QB~output_o ;
+wire \QC~output_o ;
+wire \QA~output_o ;
+wire \QDN~output_o ;
+wire \CLK~input_o ;
+wire \CLK~inputclkctrl_outclk ;
+wire \LD~input_o ;
+wire \D~input_o ;
+wire \inst|13~0_combout ;
+wire \C~input_o ;
+wire \inst|14~0_combout ;
+wire \B~input_o ;
+wire \inst|15~0_combout ;
+wire \A~input_o ;
+wire \inst|16~0_combout ;
+wire \SER~input_o ;
+wire \CLRN~input_o ;
+wire \CLRN~inputclkctrl_outclk ;
+wire \ST~input_o ;
+wire \inst|16~q ;
+wire \inst|15~q ;
+wire \inst|14~q ;
+wire \inst|13~q ;
+
+
+// Location: IOOBUF_X29_Y0_N2
+cycloneiv_io_obuf \QD~output (
+	.i(\inst|13~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\QD~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \QD~output .bus_hold = "false";
+defparam \QD~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X31_Y0_N9
+cycloneiv_io_obuf \QB~output (
+	.i(\inst|15~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\QB~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \QB~output .bus_hold = "false";
+defparam \QB~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X26_Y0_N9
+cycloneiv_io_obuf \QC~output (
+	.i(\inst|14~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\QC~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \QC~output .bus_hold = "false";
+defparam \QC~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X26_Y0_N2
+cycloneiv_io_obuf \QA~output (
+	.i(\inst|16~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\QA~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \QA~output .bus_hold = "false";
+defparam \QA~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOOBUF_X29_Y0_N9
+cycloneiv_io_obuf \QDN~output (
+	.i(!\inst|13~q ),
+	.oe(vcc),
+	.seriesterminationcontrol(16'b0000000000000000),
+	.devoe(devoe),
+	.o(\QDN~output_o ),
+	.obar());
+// synopsys translate_off
+defparam \QDN~output .bus_hold = "false";
+defparam \QDN~output .open_drain_output = "false";
+// synopsys translate_on
+
+// Location: IOIBUF_X16_Y0_N15
+cycloneiv_io_ibuf \CLK~input (
+	.i(CLK),
+	.ibar(gnd),
+	.o(\CLK~input_o ));
+// synopsys translate_off
+defparam \CLK~input .bus_hold = "false";
+defparam \CLK~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: CLKCTRL_G17
+cycloneiv_clkctrl \CLK~inputclkctrl (
+	.ena(vcc),
+	.inclk({vcc,vcc,vcc,\CLK~input_o }),
+	.clkselect(2'b00),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.outclk(\CLK~inputclkctrl_outclk ));
+// synopsys translate_off
+defparam \CLK~inputclkctrl .clock_type = "global clock";
+defparam \CLK~inputclkctrl .ena_register_mode = "none";
+// synopsys translate_on
+
+// Location: IOIBUF_X33_Y10_N8
+cycloneiv_io_ibuf \LD~input (
+	.i(LD),
+	.ibar(gnd),
+	.o(\LD~input_o ));
+// synopsys translate_off
+defparam \LD~input .bus_hold = "false";
+defparam \LD~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X33_Y11_N1
+cycloneiv_io_ibuf \D~input (
+	.i(D),
+	.ibar(gnd),
+	.o(\D~input_o ));
+// synopsys translate_off
+defparam \D~input .bus_hold = "false";
+defparam \D~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X32_Y8_N24
+cycloneiv_lcell_comb \inst|13~0 (
+// Equation(s):
+// \inst|13~0_combout  = (\LD~input_o  & ((\D~input_o ))) # (!\LD~input_o  & (\inst|13~q ))
+
+	.dataa(gnd),
+	.datab(\LD~input_o ),
+	.datac(\inst|13~q ),
+	.datad(\D~input_o ),
+	.cin(gnd),
+	.combout(\inst|13~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst|13~0 .lut_mask = 16'hFC30;
+defparam \inst|13~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X31_Y0_N1
+cycloneiv_io_ibuf \C~input (
+	.i(C),
+	.ibar(gnd),
+	.o(\C~input_o ));
+// synopsys translate_off
+defparam \C~input .bus_hold = "false";
+defparam \C~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X32_Y8_N8
+cycloneiv_lcell_comb \inst|14~0 (
+// Equation(s):
+// \inst|14~0_combout  = (\LD~input_o  & (\C~input_o )) # (!\LD~input_o  & ((\inst|14~q )))
+
+	.dataa(gnd),
+	.datab(\C~input_o ),
+	.datac(\inst|14~q ),
+	.datad(\LD~input_o ),
+	.cin(gnd),
+	.combout(\inst|14~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst|14~0 .lut_mask = 16'hCCF0;
+defparam \inst|14~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X33_Y12_N1
+cycloneiv_io_ibuf \B~input (
+	.i(B),
+	.ibar(gnd),
+	.o(\B~input_o ));
+// synopsys translate_off
+defparam \B~input .bus_hold = "false";
+defparam \B~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X32_Y8_N22
+cycloneiv_lcell_comb \inst|15~0 (
+// Equation(s):
+// \inst|15~0_combout  = (\LD~input_o  & ((\B~input_o ))) # (!\LD~input_o  & (\inst|15~q ))
+
+	.dataa(gnd),
+	.datab(\LD~input_o ),
+	.datac(\inst|15~q ),
+	.datad(\B~input_o ),
+	.cin(gnd),
+	.combout(\inst|15~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst|15~0 .lut_mask = 16'hFC30;
+defparam \inst|15~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X24_Y0_N8
+cycloneiv_io_ibuf \A~input (
+	.i(A),
+	.ibar(gnd),
+	.o(\A~input_o ));
+// synopsys translate_off
+defparam \A~input .bus_hold = "false";
+defparam \A~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: LCCOMB_X32_Y8_N26
+cycloneiv_lcell_comb \inst|16~0 (
+// Equation(s):
+// \inst|16~0_combout  = (\LD~input_o  & (\A~input_o )) # (!\LD~input_o  & ((\inst|16~q )))
+
+	.dataa(gnd),
+	.datab(\A~input_o ),
+	.datac(\inst|16~q ),
+	.datad(\LD~input_o ),
+	.cin(gnd),
+	.combout(\inst|16~0_combout ),
+	.cout());
+// synopsys translate_off
+defparam \inst|16~0 .lut_mask = 16'hCCF0;
+defparam \inst|16~0 .sum_lutc_input = "datac";
+// synopsys translate_on
+
+// Location: IOIBUF_X33_Y10_N1
+cycloneiv_io_ibuf \SER~input (
+	.i(SER),
+	.ibar(gnd),
+	.o(\SER~input_o ));
+// synopsys translate_off
+defparam \SER~input .bus_hold = "false";
+defparam \SER~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: IOIBUF_X16_Y0_N22
+cycloneiv_io_ibuf \CLRN~input (
+	.i(CLRN),
+	.ibar(gnd),
+	.o(\CLRN~input_o ));
+// synopsys translate_off
+defparam \CLRN~input .bus_hold = "false";
+defparam \CLRN~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: CLKCTRL_G19
+cycloneiv_clkctrl \CLRN~inputclkctrl (
+	.ena(vcc),
+	.inclk({vcc,vcc,vcc,\CLRN~input_o }),
+	.clkselect(2'b00),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.outclk(\CLRN~inputclkctrl_outclk ));
+// synopsys translate_off
+defparam \CLRN~inputclkctrl .clock_type = "global clock";
+defparam \CLRN~inputclkctrl .ena_register_mode = "none";
+// synopsys translate_on
+
+// Location: IOIBUF_X33_Y11_N8
+cycloneiv_io_ibuf \ST~input (
+	.i(ST),
+	.ibar(gnd),
+	.o(\ST~input_o ));
+// synopsys translate_off
+defparam \ST~input .bus_hold = "false";
+defparam \ST~input .simulate_z_as = "z";
+// synopsys translate_on
+
+// Location: FF_X32_Y8_N27
+dffeas \inst|16 (
+	.clk(!\CLK~inputclkctrl_outclk ),
+	.d(\inst|16~0_combout ),
+	.asdata(\SER~input_o ),
+	.clrn(\CLRN~inputclkctrl_outclk ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(\ST~input_o ),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\inst|16~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \inst|16 .is_wysiwyg = "true";
+defparam \inst|16 .power_up = "low";
+// synopsys translate_on
+
+// Location: FF_X32_Y8_N23
+dffeas \inst|15 (
+	.clk(!\CLK~inputclkctrl_outclk ),
+	.d(\inst|15~0_combout ),
+	.asdata(\inst|16~q ),
+	.clrn(\CLRN~inputclkctrl_outclk ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(\ST~input_o ),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\inst|15~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \inst|15 .is_wysiwyg = "true";
+defparam \inst|15 .power_up = "low";
+// synopsys translate_on
+
+// Location: FF_X32_Y8_N9
+dffeas \inst|14 (
+	.clk(!\CLK~inputclkctrl_outclk ),
+	.d(\inst|14~0_combout ),
+	.asdata(\inst|15~q ),
+	.clrn(\CLRN~inputclkctrl_outclk ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(\ST~input_o ),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\inst|14~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \inst|14 .is_wysiwyg = "true";
+defparam \inst|14 .power_up = "low";
+// synopsys translate_on
+
+// Location: FF_X32_Y8_N25
+dffeas \inst|13 (
+	.clk(!\CLK~inputclkctrl_outclk ),
+	.d(\inst|13~0_combout ),
+	.asdata(\inst|14~q ),
+	.clrn(\CLRN~inputclkctrl_outclk ),
+	.aload(gnd),
+	.sclr(gnd),
+	.sload(\ST~input_o ),
+	.ena(vcc),
+	.devclrn(devclrn),
+	.devpor(devpor),
+	.q(\inst|13~q ),
+	.prn(vcc));
+// synopsys translate_off
+defparam \inst|13 .is_wysiwyg = "true";
+defparam \inst|13 .power_up = "low";
+// synopsys translate_on
+
+assign QD = \QD~output_o ;
+
+assign QB = \QB~output_o ;
+
+assign QC = \QC~output_o ;
+
+assign QA = \QA~output_o ;
+
+assign QDN = \QDN~output_o ;
+
+endmodule

@@ -1,0 +1,237 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 5-2\simulation\qsim
+vcomparador
+Z1 !s100 O^MZDYR5fF`HHO:af3VYS3
+Z2 IBiAaNAK0^z3mWGD@T_N2?3
+Z3 VziH9aEMhgVEG09<o1cTSe3
+Z4 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 5-2\simulation\qsim
+Z5 w1698163577
+Z6 8Practica52.vo
+Z7 FPractica52.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|Practica52.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1698163578.160000
+Z12 !s107 Practica52.vo|
+!s101 -O0
+vcomparador_vlg_check_tst
+!i10b 1
+Z13 !s100 ^zchU;7fQPV65[L418UV20
+Z14 InI6ddIW=X?3E[U4e^89Z[3
+Z15 V9KBcM0F6JU74ze=AA_[9N0
+R4
+Z16 w1698163576
+Z17 8Practica52.vt
+Z18 FPractica52.vt
+L0 63
+R8
+r1
+!s85 0
+31
+Z19 !s108 1698163578.244000
+Z20 !s107 Practica52.vt|
+Z21 !s90 -work|work|Practica52.vt|
+!s101 -O0
+R10
+vcomparador_vlg_sample_tst
+!i10b 1
+Z22 !s100 ^LZ_CX^@AbBYkUNYFVQcD1
+Z23 IliMbk8Zo51P4^Q7?iW03P1
+Z24 V[NZHK^LFTMo?AQfedXI8J3
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vcomparador_vlg_vec_tst
+!i10b 1
+!s100 <zQYb`gbk2^4QX4f=@]ZC2
+I6Kc7l4ze6n61RdzZT0W<G3
+Z25 V6G]SYVk@]hJW^O^D_bgjW2
+R4
+R16
+R17
+R18
+Z26 L0 158
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vPractica52
+Z27 !s100 RBUXl7PUgTB9i;:zN4n>e0
+Z28 I_DGS80ag9<bz<85a6@o811
+Z29 VbDn]SU[^ngoiOc70;Y`Km1
+R4
+Z30 w1698078348
+R6
+R7
+L0 31
+R8
+r1
+31
+R9
+R10
+Z31 n@practica52
+Z32 !s108 1698078349.365000
+R12
+!i10b 1
+!s85 0
+!s101 -O0
+vPractica52_vlg_check_tst
+Z33 !s100 [fWnBeoDz<A8INg4k_8UK1
+Z34 IP_IQ=PaJJ1^EdlZWfQ^C>3
+Z35 V0nE7h=mhNjE9DY_]WLf`i1
+R4
+Z36 w1698078347
+R17
+R18
+L0 59
+R8
+r1
+31
+Z37 !s108 1698078349.443000
+Z38 !s107 Practica52.vt|
+R21
+R10
+Z39 n@practica52_vlg_check_tst
+!i10b 1
+!s85 0
+!s101 -O0
+vPractica52_vlg_sample_tst
+Z40 !s100 lb2c?W;_RQ1FZU_ZlBk2f0
+Z41 I;XejbXdLSJIeDS[HCh;Yh0
+Z42 VJP934BRKC36jBncmBbaKE0
+R4
+R36
+R17
+R18
+L0 29
+R8
+r1
+31
+R37
+R38
+R21
+R10
+Z43 n@practica52_vlg_sample_tst
+!i10b 1
+!s85 0
+!s101 -O0
+vPractica52_vlg_vec_tst
+Z44 Ig<U:`CRcZBgN=`dIOUOjC2
+Z45 V@QAJ1J`7ihVn^`=DA=kcl2
+R4
+R36
+R17
+R18
+Z46 L0 154
+R8
+r1
+31
+R37
+R38
+R21
+R10
+Z47 n@practica52_vlg_vec_tst
+Z48 !s100 H<]5HnNGPoW@bSnC]4KU`2
+!i10b 1
+!s85 0
+!s101 -O0
+vselec_mayor
+Z49 I01[jWVOA@mCX5G7PMhz?f3
+Z50 VYmJUe5V3@4BL_jbm`4k:20
+R4
+Z51 w1698159961
+R6
+R7
+L0 31
+R8
+r1
+31
+R9
+R10
+Z52 !s100 514Q8cz>5anbUJSSjYHcL3
+Z53 !s108 1698159962.922000
+R12
+!i10b 1
+!s85 0
+!s101 -O0
+vselec_mayor_vlg_check_tst
+Z54 InGMkjo5nM__3]PF^@Q@lG0
+Z55 VnkCj7X`R>6G[HClY8`dN[2
+R4
+Z56 w1698159960
+R17
+R18
+L0 61
+R8
+r1
+31
+Z57 !s108 1698159962.994000
+R38
+R21
+R10
+Z58 !s100 01EjWe6g;VZbVT>U`RPLh0
+!i10b 1
+!s85 0
+!s101 -O0
+vselec_mayor_vlg_sample_tst
+Z59 IL5PH4MiFH@<mkV0`8ZI]>0
+Z60 Vj5]9XQ5m0PB:F;3mAe0X?3
+R4
+R56
+R17
+R18
+L0 29
+R8
+r1
+31
+R57
+R38
+R21
+R10
+Z61 !s100 dEg?5eMaP;7Ta89^HNb0B1
+!i10b 1
+!s85 0
+!s101 -O0
+vselec_mayor_vlg_vec_tst
+Z62 I3NA0FK7IYRJ9zaUg;kMTF3
+Z63 VWdb9S71nB1?6:<5<2A;Po3
+R4
+R56
+R17
+R18
+Z64 L0 236
+R8
+r1
+31
+R57
+R38
+R21
+R10
+Z65 !s100 oY6^H:?0lJl;:1USAFbQ>3
+!i10b 1
+!s85 0
+!s101 -O0

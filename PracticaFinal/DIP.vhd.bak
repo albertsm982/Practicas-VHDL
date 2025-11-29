@@ -1,0 +1,17 @@
+library IEEE;
+use IEEE.STD_LOGIC_1164.ALL;
+use IEEE.STD_LOGIC_ARITH.ALL;
+use IEEE.STD_LOGIC_UNSIGNED.ALL;
+
+entity DIP is
+    Port ( DIP_Switch : in STD_LOGIC_VECTOR (3 downto 0);
+           Output : out STD_LOGIC_VECTOR (3 downto 0));
+end DIP;
+
+architecture Behavioral of DIP is
+begin
+    process(DIP_Switch)
+    begin
+        Output <= DIP_Switch;
+    end process;
+end Behavioral;

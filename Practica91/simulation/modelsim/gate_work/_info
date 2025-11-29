@@ -1,0 +1,25 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica91\simulation\modelsim
+vcircuitos_varios
+!i10b 1
+!s100 iPhBb>G;:KX@FW1@VQdD_2
+IH<P54<7ga=MmjUIQ4^4z02
+V1z76FKlK`bf7oVcLVOEGE3
+Z1 dC:\Users\Usuario\Documents\UBU\Digitales\Practica91\simulation\modelsim
+w1700608209
+8circuitos_varios.vo
+Fcircuitos_varios.vo
+L0 31
+OV;L;10.1d;51
+r1
+!s85 0
+31
+!s108 1700608360.072000
+!s107 circuitos_varios.vo|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+.|circuitos_varios.vo|
+!s101 -O0
+o-vlog01compat -work work -O0
+!s92 -vlog01compat -work work +incdir+. -O0

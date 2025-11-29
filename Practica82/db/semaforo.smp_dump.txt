@@ -1,0 +1,18 @@
+
+State Machine - |CajaFuerte|estado_siguiente
+Name estado_siguiente.Alarma_Activada estado_siguiente.Paso_l2 estado_siguiente.Paso_l1 estado_siguiente.Paso_l0 estado_siguiente.Esperando_Puerta estado_siguiente.Inicial 
+estado_siguiente.Inicial 0 0 0 0 0 0 
+estado_siguiente.Esperando_Puerta 0 0 0 0 1 1 
+estado_siguiente.Paso_l0 0 0 0 1 0 1 
+estado_siguiente.Paso_l1 0 0 1 0 0 1 
+estado_siguiente.Paso_l2 0 1 0 0 0 1 
+estado_siguiente.Alarma_Activada 1 0 0 0 0 1 
+
+State Machine - |CajaFuerte|estado_actual
+Name estado_actual.Alarma_Activada estado_actual.Paso_l2 estado_actual.Paso_l1 estado_actual.Paso_l0 estado_actual.Esperando_Puerta estado_actual.Inicial 
+estado_actual.Inicial 0 0 0 0 0 0 
+estado_actual.Esperando_Puerta 0 0 0 0 1 1 
+estado_actual.Paso_l0 0 0 0 1 0 1 
+estado_actual.Paso_l1 0 0 1 0 0 1 
+estado_actual.Paso_l2 0 1 0 0 0 1 
+estado_actual.Alarma_Activada 1 0 0 0 0 1 

@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 6-3\simulation\qsim
+vsistema
+Z1 !s100 [5LEYfPEOXo72Y]E1:@Nd1
+Z2 I:l95cDlTzCA1df82c0Jaa3
+Z3 Vk@LD^IIXUD4HmN<N8a07m2
+Z4 dC:\Users\Usuario\Documents\UBU\Digitales\Practica 6-3\simulation\qsim
+Z5 w1698697524
+Z6 8sistema.vo
+Z7 Fsistema.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|sistema.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1698697524.969000
+Z12 !s107 sistema.vo|
+!s101 -O0
+vsistema_vlg_check_tst
+!i10b 1
+Z13 !s100 dNZe6Sbgf]MH@hg=U5hTY3
+Z14 Ii97^Cm17gePQ1cXz1B2FE2
+Z15 VXQdLMQebZK@LBHX3lGUYg0
+R4
+Z16 w1698697523
+Z17 8sistema.vt
+Z18 Fsistema.vt
+L0 63
+R8
+r1
+!s85 0
+31
+Z19 !s108 1698697525.056000
+Z20 !s107 sistema.vt|
+Z21 !s90 -work|work|sistema.vt|
+!s101 -O0
+R10
+vsistema_vlg_sample_tst
+!i10b 1
+Z22 !s100 GCRE14OZ_AGlDegl:__RM0
+Z23 ISnW?PB0m<kNUX1fWnb<o_1
+Z24 V;gE5W;z3nlaWi8i:f^BCa2
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vsistema_vlg_vec_tst
+!i10b 1
+!s100 C_lF:87P0eQ51ZRDIQM8]1
+I@oi9MEmbYXZ_^l09<G[;W0
+Z25 Val[12]02>ich2[NUg6PWY0
+R4
+R16
+R17
+R18
+Z26 L0 238
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10

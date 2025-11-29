@@ -1,0 +1,7 @@
+
+State Machine - |semaforo|presente
+Name presente.rojo presente.ambar presente.verde presente.inicial 
+presente.inicial 0 0 0 0 
+presente.verde 0 0 1 1 
+presente.ambar 0 1 0 1 
+presente.rojo 1 0 0 1 
